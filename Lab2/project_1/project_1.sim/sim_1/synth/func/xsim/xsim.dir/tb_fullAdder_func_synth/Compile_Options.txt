@@ -1,0 +1,1 @@
+-wto "5dcf7eba4e304561b35499486974c3a7" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_fullAdder_func_synth" "xil_defaultlib.tb_fullAdder" -log "elaborate.log" 

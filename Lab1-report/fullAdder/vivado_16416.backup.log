@@ -1,0 +1,457 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Feb 26 16:23:34 2024
+# Process ID: 16416
+# Current directory: D:/Place_for_file/FPGA_files/my_first_FPGA_project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13948 D:\Place_for_file\FPGA_files\my_first_FPGA_project\my_first_FPGA_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/my_first_FPGA_project/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/my_first_FPGA_project\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Mon Feb 26 16:25:02 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1116.535 ; gain = 0.000
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1759.402 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1759.402 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1759.402 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:22 ; elapsed = 00:00:16 . Memory (MB): peak = 1913.855 ; gain = 898.797
+WARNING: [Timing 38-313] There are no user specified timing constraints. Timing constraints are needed for proper timing analysis.
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 10:01:48
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-05:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:19 . Memory (MB): peak = 1978.699 ; gain = 16.062
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/Counter.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/Counter.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'counter_tbw' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj counter_tbw_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 3589.652 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '10' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "counter_tbw_behav -key {Behavioral:sim_1:Functional:counter_tbw} -tclbatch {counter_tbw.tcl} -view {D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+open_wave_config D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg
+source counter_tbw.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 4us
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'counter_tbw_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 4us
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:16 . Memory (MB): peak = 3621.859 ; gain = 32.207
+save_wave_config {D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg}
+relaunch_sim
+suspend_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 3721.500 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'counter_tbw' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj counter_tbw_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:13 . Memory (MB): peak = 3722.195 ; gain = 0.695
+launch_simulation -mode post-synthesis -type functional
+Command: launch_simulation -mode post-synthesis -type functional
+INFO: [Vivado 12-5682] Launching post-synthesis functional simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3722.195 ; gain = 0.000
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc]
+Finished Parsing XDC File [D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3743.938 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [SIM-utils-24] Writing simulation netlist file for design 'synth_1'...
+INFO: [SIM-utils-26] write_vhdl -mode funcsim -nolib -force -file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim/counter_tbw_func_synth.vhd"
+INFO: [SIM-utils-36] Netlist generated:D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim/counter_tbw_func_synth.vhd
+INFO: [SIM-utils-54] Inspecting design source files for 'counter_tbw' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim'
+"xvhdl --incr --relax -prj counter_tbw_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim/counter_tbw_func_synth.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Counter'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_func_synth xil_defaultlib.counter_tbw -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_func_synth xil_defaultlib.counter_tbw -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling architecture bufg_v of entity unisim.BUFG [bufg_default]
+Compiling architecture ibuf_v of entity unisim.IBUF [\IBUF(1,9)(1,1)(1,4)(1,7)\]
+Compiling architecture obuf_v of entity unisim.OBUF [\OBUF(1,9)(1,7)(1,4)\]
+Compiling architecture lut1_v of entity unisim.LUT1 [\LUT1(init="0001")(0,3)\]
+Compiling architecture lut3_v of entity unisim.LUT3 [\LUT3(init="01101001")(0,7)\]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="0111100011100001")(0...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="01111111100000001111...]
+Compiling architecture fdce_v of entity unisim.FDCE [fdce_default]
+Compiling architecture fdpe_v of entity unisim.FDPE [fdpe_default]
+Compiling architecture structure of entity xil_defaultlib.Counter [counter_default]
+Compiling architecture behavior of entity xil_defaultlib.counter_tbw
+Built simulation snapshot counter_tbw_func_synth
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim/xsim.dir/counter_tbw_func_synth/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Feb 26 17:17:19 2024...
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 3803.426 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/func/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "counter_tbw_func_synth -key {Post-Synthesis:sim_1:Functional:counter_tbw} -tclbatch {counter_tbw.tcl} -view {D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+open_wave_config D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg
+source counter_tbw.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 4us
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'counter_tbw_func_synth' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 4us
+launch_simulation: Time (s): cpu = 00:00:13 ; elapsed = 00:00:17 . Memory (MB): peak = 3825.211 ; gain = 103.016
+launch_simulation -mode post-synthesis -type timing
+Command: launch_simulation -mode post-synthesis -type timing
+INFO: [Vivado 12-5682] Launching post-synthesis timing simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-20] The target language is set to VHDL, it is not supported for simulation type 'timing', using Verilog instead.
+INFO: [SIM-utils-24] Writing simulation netlist file for design 'synth_1'...
+INFO: [SIM-utils-25] write_verilog -mode timesim -nolib -sdf_anno true -force -file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/counter_tbw_time_synth.v"
+INFO: [SIM-utils-27] Writing SDF file...
+INFO: [SIM-utils-28] write_sdf -mode timesim -process_corner slow -force -file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/counter_tbw_time_synth.sdf"
+INFO: [SIM-utils-36] Netlist generated:D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/counter_tbw_time_synth.v
+INFO: [SIM-utils-37] SDF generated:D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/counter_tbw_time_synth.sdf
+INFO: [SIM-utils-54] Inspecting design source files for 'counter_tbw' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim'
+"xvlog --incr --relax -prj counter_tbw_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/counter_tbw_time_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Counter
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --incr --relax -prj counter_tbw_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '5' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot counter_tbw_time_synth -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.counter_tbw xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 --maxdelay -L xil_defaultlib -L simprims_ver -L secureip --snapshot counter_tbw_time_synth -transport_int_delays -pulse_r 0 -pulse_int_r 0 -pulse_e 0 -pulse_int_e 0 xil_defaultlib.counter_tbw xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+INFO: [XSIM 43-3451] SDF backannotation process started with SDF file "counter_tbw_time_synth.sdf", for root module "counter_tbw/uut".
+INFO: [XSIM 43-3452] SDF backannotation was successful for SDF file "counter_tbw_time_synth.sdf", for root module "counter_tbw/uut".
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling package vl.vl_types
+Compiling module xil_defaultlib.glbl
+Compiling module simprims_ver.BUFG
+Compiling module simprims_ver.IBUF
+Compiling module simprims_ver.OBUF
+Compiling module simprims_ver.x_lut1_mux2
+Compiling module simprims_ver.LUT1
+Compiling module simprims_ver.x_lut3_mux8
+Compiling module simprims_ver.LUT3(INIT=8'b01101001)
+Compiling module simprims_ver.LUT4(INIT=16'b0111100011100001)
+Compiling module simprims_ver.LUT5(INIT=32'b011111111000000011...
+Compiling module simprims_ver.FDCE_default
+Compiling module simprims_ver.FDPE_default
+Compiling module xil_defaultlib.Counter
+Compiling architecture behavior of entity xil_defaultlib.counter_tbw
+Built simulation snapshot counter_tbw_time_synth
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim/xsim.dir/counter_tbw_time_synth/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Feb 26 17:18:50 2024...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 3828.055 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/synth/timing/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "counter_tbw_time_synth -key {Post-Synthesis:sim_1:Timing:counter_tbw} -tclbatch {counter_tbw.tcl} -view {D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+open_wave_config D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg
+source counter_tbw.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 4us
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'counter_tbw_time_synth' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 4us
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:15 . Memory (MB): peak = 3836.555 ; gain = 8.500
+current_sim simulation_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim/simulate.log"
+relaunch_sim
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+INFO: [Common 17-344] 'suspend_sim' was cancelled
+INFO: [Common 17-17] undo 'relaunch_sim'
+INFO: [Common 17-17] undo 'relaunch_sim'
+INFO: [Common 17-344] 'relaunch_sim' was cancelled
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim/simulate.log"
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim/simulate.log"
+current_sim simulation_3
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 3858.512 ; gain = 0.000
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'counter_tbw' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj counter_tbw_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Counter'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot counter_tbw_behav xil_defaultlib.counter_tbw -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package ieee.numeric_std
+Compiling architecture behavioral of entity xil_defaultlib.Counter [counter_default]
+Compiling architecture behavior of entity xil_defaultlib.counter_tbw
+Built simulation snapshot counter_tbw_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim/xsim.dir/counter_tbw_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Feb 26 17:26:59 2024...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 3858.512 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "counter_tbw_behav -key {Behavioral:sim_1:Functional:counter_tbw} -tclbatch {counter_tbw.tcl} -view {D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+open_wave_config D:/Place_for_file/FPGA_files/my_first_FPGA_project/counter_tbw_behav.wcfg
+source counter_tbw.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 4us
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'counter_tbw_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 4us
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 3858.512 ; gain = 0.000
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Mon Feb 26 17:27:30 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Mon Feb 26 17:28:05 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/runme.log
+current_design impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Mon Feb 26 17:29:04 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.runs/impl_1/Counter.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Feb 26 18:10:45 2024...

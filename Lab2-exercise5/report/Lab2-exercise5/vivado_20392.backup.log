@@ -1,0 +1,1977 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Apr 18 17:10:57 2024
+# Process ID: 20392
+# Current directory: D:/Place_for_file/FPGA_files/Lab2-exercise5
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent4588 D:\Place_for_file\FPGA_files\Lab2-exercise5\paradigm_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/Lab2-exercise5/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/Lab2-exercise5\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.ip_user_files'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+update_compile_order -fileset sources_1
+set_property top Fibonacci_function [current_fileset]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Place_for_file\FPGA_files\Lab2-exercise5\paradigm_project.srcs\sim_1\new\tb_Fibonacci_function.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Place_for_file\FPGA_files\Lab2-exercise5\paradigm_project.srcs\sources_1\new\Fibonacci_function.vhd:]
+ERROR: [Common 17-180] Spawn failed: No error
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:50]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:52]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_runs synth_1 -jobs 8
+[Thu Apr 18 18:07:45 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation -mode post-synthesis -type functional
+Command: launch_simulation -mode post-synthesis -type functional
+INFO: [Vivado 12-5682] Launching post-synthesis functional simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a100tcsg324-1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1195.480 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1275.750 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:13 ; elapsed = 00:00:08 . Memory (MB): peak = 1443.570 ; gain = 426.832
+INFO: [SIM-utils-24] Writing simulation netlist file for design 'synth_1'...
+INFO: [SIM-utils-26] write_vhdl -mode funcsim -nolib -force -file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim/tb_Fibonacci_function_func_synth.vhd"
+INFO: [SIM-utils-36] Netlist generated:D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim/tb_Fibonacci_function_func_synth.vhd
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim/tb_Fibonacci_function_func_synth.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_func_synth xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_func_synth xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/synth/func/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:19 ; elapsed = 00:00:11 . Memory (MB): peak = 1470.133 ; gain = 453.395
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-1360] signal cannot be unconstrained [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd:53]
+ERROR: [XSIM 43-3321] Static elaboration of top level VHDL design unit tb_fibonacci_function in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim/xsim.dir/tb_Fibonacci_function_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sun Apr 21 14:27:39 2024...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:13 . Memory (MB): peak = 1857.918 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '13' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:19 . Memory (MB): peak = 1936.062 ; gain = 78.145
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1941.059 ; gain = 4.996
+current_wave_config {Untitled 2}
+Untitled 2
+add_wave {{/tb_Fibonacci_function/uut/n_reg}} {{/tb_Fibonacci_function/uut/n_next}} {{/tb_Fibonacci_function/uut/a_reg}} {{/tb_Fibonacci_function/uut/a_next}} {{/tb_Fibonacci_function/uut/b_reg}} {{/tb_Fibonacci_function/uut/b_next}} {{/tb_Fibonacci_function/uut/state_reg}} {{/tb_Fibonacci_function/uut/state_next}} {{/tb_Fibonacci_function/uut/start_reg}} {{/tb_Fibonacci_function/uut/start_next}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1946.887 ; gain = 0.973
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1954.723 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1955.684 ; gain = 0.000
+current_wave_config {Untitled 2}
+Untitled 2
+add_wave {{/tb_Fibonacci_function/uut/output1}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1958.188 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 1958.188 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+current_wave_config {Untitled 3}
+Untitled 3
+add_wave {{/tb_Fibonacci_function/uut/output1}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1961.727 ; gain = 0.316
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/tb_Fibonacci_function/uut/output1}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 1963.918 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.160 ; gain = 24.875
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/tb_Fibonacci_function/uut/output1_reg}} {{/tb_Fibonacci_function/uut/output1_next}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.176 ; gain = 0.016
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.238 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.332 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.496 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 2018.559 ; gain = 0.000
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/tb_Fibonacci_function/uut/a_reg}} {{/tb_Fibonacci_function/uut/a_next}} {{/tb_Fibonacci_function/uut/b_reg}} {{/tb_Fibonacci_function/uut/b_next}} {{/tb_Fibonacci_function/uut/state_reg}} {{/tb_Fibonacci_function/uut/state_next}} {{/tb_Fibonacci_function/uut/start_reg}} {{/tb_Fibonacci_function/uut/start_next}} 
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 2018.988 ; gain = 0.402
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2019.488 ; gain = 0.230
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 2019.594 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 2020.047 ; gain = 0.441
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sim_1/new/tb_Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 2020.129 ; gain = 0.000
+close [ open D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd w ]
+add_files D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd
+close [ open D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd w ]
+add_files D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd
+update_compile_order -fileset sources_1
+close [ open D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd w ]
+add_files D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd
+update_compile_order -fileset sources_1
+close [ open D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd w ]
+add_files D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd
+update_compile_order -fileset sources_1
+set_property top final_presentation [current_fileset]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 16:45:00 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 16:46:42 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 16:48:22 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+file mkdir D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1
+file mkdir D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new
+close [ open D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc w ]
+add_files -fileset constrs_1 D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 16:52:12 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+[Sun Apr 21 16:52:12 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 16:54:37 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+[Sun Apr 21 16:54:37 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 16:55:59 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2020.2
+  **** Build date : Nov 18 2020 at 10:01:48
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-05:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:01 ; elapsed = 00:00:13 . Memory (MB): peak = 2026.605 ; gain = 0.000
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 16:57:39 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 16:58:12 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3637.961 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Finished Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 16:59:04 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7a100tcsg324-1
+Top: final_presentation
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3872.117 ; gain = 220.176
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'final_presentation' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:47]
+INFO: [Synth 8-3491] module 'Fibonacci_function' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:37' bound to instance 'Fibonacci' of component 'Fibonacci_function' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:88]
+INFO: [Synth 8-638] synthesizing module 'Fibonacci_function' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:45]
+WARNING: [Synth 8-614] signal 'n' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:57]
+WARNING: [Synth 8-614] signal 'n' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:77]
+INFO: [Synth 8-256] done synthesizing module 'Fibonacci_function' (1#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:45]
+INFO: [Synth 8-3491] module 'final_segment_display' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:34' bound to instance 'display' of component 'final_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'final_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:50]
+INFO: [Synth 8-3491] module 'frequency_divider' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:36' bound to instance 'divider' of component 'frequency_divider' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'frequency_divider' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'frequency_divider' (2#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:42]
+INFO: [Synth 8-3491] module 'seven_segment_display' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:36' bound to instance 'display' of component 'seven_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:76]
+INFO: [Synth 8-638] synthesizing module 'seven_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:53]
+INFO: [Synth 8-226] default block is never used [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:71]
+WARNING: [Synth 8-614] signal 'bcd1' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd2' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd3' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd4' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd5' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd6' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd7' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd8' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+INFO: [Synth 8-256] done synthesizing module 'seven_segment_display' (3#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'final_segment_display' (4#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'final_presentation' (5#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:47]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3944.438 ; gain = 292.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3944.438 ; gain = 292.496
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 3944.438 ; gain = 292.496
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 3944.438 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Finished Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4038.801 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 4052.469 ; gain = 400.527
+17 Infos, 10 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 4052.750 ; gain = 400.809
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4088.070 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.153 . Memory (MB): peak = 4240.719 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.153 . Memory (MB): peak = 4240.719 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4240.719 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Timing 38-313] There are no user specified timing constraints. Timing constraints are needed for proper timing analysis.
+current_design rtl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+current_design impl_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 17:05:11 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+current_design rtl_1
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 17:05:52 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+refresh_design
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 4402.043 ; gain = 74.059
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'final_presentation' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:47]
+INFO: [Synth 8-3491] module 'Fibonacci_function' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:37' bound to instance 'Fibonacci' of component 'Fibonacci_function' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:88]
+INFO: [Synth 8-638] synthesizing module 'Fibonacci_function' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:45]
+WARNING: [Synth 8-614] signal 'n' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:57]
+WARNING: [Synth 8-614] signal 'n' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:77]
+INFO: [Synth 8-256] done synthesizing module 'Fibonacci_function' (1#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd:45]
+INFO: [Synth 8-3491] module 'final_segment_display' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:34' bound to instance 'display' of component 'final_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'final_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:50]
+INFO: [Synth 8-3491] module 'frequency_divider' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:36' bound to instance 'divider' of component 'frequency_divider' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'frequency_divider' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'frequency_divider' (2#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/frequency_divider.vhd:42]
+INFO: [Synth 8-3491] module 'seven_segment_display' declared at 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:36' bound to instance 'display' of component 'seven_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:76]
+INFO: [Synth 8-638] synthesizing module 'seven_segment_display' [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:53]
+INFO: [Synth 8-226] default block is never used [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:71]
+WARNING: [Synth 8-614] signal 'bcd1' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd2' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd3' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd4' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd5' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd6' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd7' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+WARNING: [Synth 8-614] signal 'bcd8' is read in the process but is not in the sensitivity list [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:92]
+INFO: [Synth 8-256] done synthesizing module 'seven_segment_display' (3#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/seven_segment_display.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'final_segment_display' (4#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_segment_display.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'final_presentation' (5#1) [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/final_presentation.vhd:47]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 4463.680 ; gain = 135.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 4463.680 ; gain = 135.695
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:04 . Memory (MB): peak = 4463.680 ; gain = 135.695
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 4479.016 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Finished Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Completed Processing XDC Constraints
+
+refresh_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 4479.016 ; gain = 151.031
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 17:06:51 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_Fibonacci_function' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_Fibonacci_function_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/sources_1/new/Fibonacci_function.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Fibonacci_function'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+"xelab -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 331c20c5529245c790a51fb084084487 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_Fibonacci_function_behav xil_defaultlib.tb_Fibonacci_function -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture behavioral of entity xil_defaultlib.Fibonacci_function [fibonacci_function_default]
+Compiling architecture behavioral of entity xil_defaultlib.tb_fibonacci_function
+Built simulation snapshot tb_Fibonacci_function_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_Fibonacci_function_behav -key {Behavioral:sim_1:Functional:tb_Fibonacci_function} -tclbatch {tb_Fibonacci_function.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_Fibonacci_function.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_Fibonacci_function_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 17:25:44 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 17:26:26 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 17:27:19 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 18:30:05 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 18:30:39 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 18:31:45 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 18:32:25 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 18:33:30 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 18:38:47 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 18:39:53 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 18:40:34 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 18:41:31 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+current_design synth_1
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 4511.402 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 150 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'final_presentation' is not ideal for floorplanning, since the cellview 'Fibonacci_function' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+Finished Parsing XDC File [D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.srcs/constrs_1/new/cons_final_presentation.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+current_design impl_1
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 4513.266 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 150 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'final_presentation' is not ideal for floorplanning, since the cellview 'Fibonacci_function' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.135 . Memory (MB): peak = 4513.266 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.135 . Memory (MB): peak = 4513.266 ; gain = 0.000
+WARNING: [Timing 38-313] There are no user specified timing constraints. Timing constraints are needed for proper timing analysis.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 18:54:04 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 8
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Sun Apr 21 18:54:51 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sun Apr 21 18:56:14 2024] Launched impl_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1
+
+launch_runs synth_1 -jobs 8
+[Sun Apr 21 19:19:04 2024] Launched synth_1...
+Run output will be captured here: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/synth_1/runme.log
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292A6E80EA
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Apr 21 19:33:43 2024...

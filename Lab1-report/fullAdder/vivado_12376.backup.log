@@ -1,0 +1,592 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Feb 27 00:13:13 2024
+# Process ID: 12376
+# Current directory: D:/Place_for_file/FPGA_files/fullAdder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15476 D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/fullAdder/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/fullAdder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.xpr
+INFO: [Project 1-313] Project file moved from 'D:/Place_for_file/FPGA_files/my_first_FPGA_project' since last save.
+WARNING: [filemgmt 56-2] Default IP Output Path : Could not find the directory 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.gen/sources_1', nor could it be found using path 'D:/Place_for_file/FPGA_files/my_first_FPGA_project/my_first_FPGA_project.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd] -no_script -reset -force -quiet
+remove_files  D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd
+import_files
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sim_1'
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/fullAdder.vhd w ]
+add_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/fullAdder.vhd
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd w ]
+add_files -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim/xsim.dir/tb_fullAdder_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Feb 27 00:29:01 2024...
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:13 . Memory (MB): peak = 1016.180 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '14' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 4us
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 4us
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:19 . Memory (MB): peak = 1016.180 ; gain = 0.000
+add_bp {D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd} 53
+remove_bps -file {D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd} -line 53
+set_property -name {xsim.simulate.runtime} -value {100ns} -objects [get_filesets sim_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.srcs\sources_1\new\fullAdder.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.srcs\sources_1\new\Counter.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.srcs\sim_1\new\tb_fullAdder.vhd:]
+ERROR: [Common 17-180] Spawn failed: No such file or directory
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/tb_fullAdder}} 
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+set_property source_mgmt_mode All [current_project]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 1016.180 ; gain = 0.000
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim/simulate.log"
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd w ]
+add_files -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim/simulate.log"
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000
+update_compile_order -fileset sim_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-4940] 'full_adder' remains a black box since it has no binding entity [D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd:50]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fullAdder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xvhdl --incr --relax -prj tb_fullAdder_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+"xelab -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 8b7f9e019c5d4088a8df42cfbc3233f2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_fullAdder_behav xil_defaultlib.tb_fullAdder -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture dataflow of entity xil_defaultlib.fullAdder [fulladder_default]
+Compiling architecture test of entity xil_defaultlib.tb_fulladder
+Built simulation snapshot tb_fullAdder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fullAdder_behav -key {Behavioral:sim_1:Functional:tb_fullAdder} -tclbatch {tb_fullAdder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_fullAdder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fullAdder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1016.180 ; gain = 0.000

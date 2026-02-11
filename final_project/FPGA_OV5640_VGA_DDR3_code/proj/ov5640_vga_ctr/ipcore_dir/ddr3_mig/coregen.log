@@ -1,0 +1,108 @@
+INFO:sim:172 - Generating IP...
+Customizing IP...
+Finished Customizing.
+Resolving generic values...
+Finished resolving generic values.
+INFO:sim:993 - The selected IP does not support an ASY schematic symbol.
+INFO:sim:949 - Finished generation of ASY schematic symbol.
+WARNING:sim - The chosen IP does not support an SYM schematic symbol.
+Generating metadata file...
+Generating ISE project...
+XCO file found: ddr3_mig.xco
+XMDF file found: ddr3_mig_xmdf.tcl
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/ddr3_mig.v -view all -origin_type
+created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/ddr3_mig.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/infrastructure.v -view all
+-origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/infrastructure.v" into
+   library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/iodrp_controller.v
+-view all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/iodrp_controll
+   er.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/iodrp_mcb_controller.
+v -view all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/iodrp_mcb_cont
+   roller.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_raw_wrapper.v
+-view all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_raw_wrappe
+   r.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_soft_calibration.
+v -view all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_soft_calib
+   ration.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_soft_calibration_
+top.v -view all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_soft_calib
+   ration_top.v" into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_ui_top.v -view
+all -origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/mcb_controller/mcb_ui_top.v"
+   into library work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/memc_wrapper.v -view all
+-origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcor
+   e_dir/ddr3_mig/tmp/_cg/ddr3_mig/user_design/rtl/memc_wrapper.v" into library
+   work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding
+E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ipcore_di
+r/ddr3_mig/tmp/_cg/ddr3_mig/user_design/par/ddr3_mig.ucf -view all -origin_type
+created
+INFO:TclTasksC:2116 - The automatic calculation of top has been turned-off.
+   Please set the new top explicitly by running the "project set top" command.
+   To re-calculate the new top automatically, set the "Auto Implementation Top"
+   property to true.
+Top level has been set to "/ddr3_mig"
+Generating README file...
+Generating FLIST file...
+INFO:sim:948 - Finished FLIST file generation.
+Launching README viewer...
+Moving files to output directory...
+Finished moving files to output directory
+Wrote CGP file for project 'ddr3_mig'.

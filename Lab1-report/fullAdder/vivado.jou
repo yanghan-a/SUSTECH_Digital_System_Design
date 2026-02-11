@@ -1,0 +1,68 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Mar  9 10:22:33 2024
+# Process ID: 19056
+# Current directory: D:/Place_for_file/FPGA_files/fullAdder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22592 D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/fullAdder/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/fullAdder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_fullAdder.tcl
+current_wave_config {Untitled 1}
+add_wave {{/tb_fullAdder/uut/s1}} {{/tb_fullAdder/uut/s2}} {{/tb_fullAdder/uut/s3}} 
+relaunch_sim
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+current_wave_config {Untitled 2}
+add_wave {{/tb_fullAdder/uut/s1}} {{/tb_fullAdder/uut/s2}} {{/tb_fullAdder/uut/s3}} 
+relaunch_sim
+set_property -name {xsim.simulate.runtime} -value {90ns} -objects [get_filesets sim_1]
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+current_wave_config {Untitled 3}
+add_wave {{/tb_fullAdder/uut}} 
+relaunch_sim
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+current_wave_config {Untitled 4}
+add_wave {{/tb_fullAdder/uut/s2}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fullAdder/uut/s1}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fullAdder/uut/s3}} 
+relaunch_sim
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+open_run impl_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+open_run synth_1 -name synth_1
+current_design impl_1
+launch_simulation -mode post-synthesis -type functional
+source tb_fullAdder.tcl
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+create_hw_cfgmem -hw_device [get_hw_devices xc7a100t_0] -mem_dev [lindex [get_cfgmem_parts {s25fl128sxxxxxx0-spi-x1_x2_x4}] 0]
+close_sim
+current_sim simulation_6
+close_sim
+close_sim

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Mar  4 17:17:08 2024
+# Process ID: 18084
+# Current directory: D:/桌面/Lab2/project_1/project_1.runs/synth_1
+# Command line: vivado.exe -log fullAdder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fullAdder.tcl
+# Log file: D:/桌面/Lab2/project_1/project_1.runs/synth_1/fullAdder.vds
+# Journal file: D:/桌面/Lab2/project_1/project_1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source fullAdder.tcl -notrace
+Command: synth_design -top fullAdder -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 5988
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1018.672 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'fullAdder' [D:/桌面/Lab2/project_1/project_1.srcs/sources_1/new/fullAdder.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'fullAdder' (1#1) [D:/桌面/Lab2/project_1/project_1.srcs/sources_1/new/fullAdder.vhd:42]

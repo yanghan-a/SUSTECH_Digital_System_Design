@@ -1,0 +1,1 @@
+vhdtdtfi -lang verilog -prj ov5640_vga_ctr -o E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/power_on_ctr.tfi -lib work E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/src//power_on_ctr.v -module power_on_ctr -template D:/MySoft_installed/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 

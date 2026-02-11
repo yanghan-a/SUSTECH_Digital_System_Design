@@ -1,0 +1,19 @@
+
+
+
+// Instantiate the module
+vga_display instance_name (
+    .vga_clk_i(vga_clk_i), 
+    .vga_rst_i(vga_rst_i), 
+    .vga_Hsync_o(vga_Hsync_o), 
+    .vga_Vsync_o(vga_Vsync_o), 
+    .vga_R_o(vga_R_o), 
+    .vga_G_o(vga_G_o), 
+    .vga_B_o(vga_B_o), 
+    .ddr3_rd_addr_rst_o(ddr3_rd_addr_rst_o), 
+    .ddr3_rd_req_o(ddr3_rd_req_o), 
+    .ddr3_rd_en_o(ddr3_rd_en_o), 
+    .ddr3_data_vga_i(ddr3_data_vga_i)
+    );
+
+

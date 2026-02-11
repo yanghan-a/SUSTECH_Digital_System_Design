@@ -1,0 +1,1 @@
+-wto "5dcf7eba4e304561b35499486974c3a7" --incr --debug "typical" --relax --mt "2" --maxdelay -L "xil_defaultlib" -L "simprims_ver" -L "secureip" --snapshot "tb_fullAdder_time_synth" -transport_int_delays -pulse_r "0" -pulse_int_r "0" -pulse_e "0" -pulse_int_e "0" "xil_defaultlib.tb_fullAdder" "xil_defaultlib.glbl" -log "elaborate.log" 

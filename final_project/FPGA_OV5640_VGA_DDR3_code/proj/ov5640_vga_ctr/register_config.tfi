@@ -1,0 +1,18 @@
+
+
+
+// Instantiate the module
+register_config instance_name (
+    .clk(clk), 
+    .camera_rstn_i(camera_rstn_i), 
+    .init_reg_rdy_i(init_reg_rdy_i), 
+    .strobe_light_key_i(strobe_light_key_i), 
+    .clc_20K_o(clc_20K_o), 
+    .reg_index_o(reg_index_o), 
+    .strobe_flash_o(strobe_flash_o), 
+    .config_reg_done_o(config_reg_done_o), 
+    .iic_sclk_o(iic_sclk_o), 
+    .iic_sda(iic_sda)
+    );
+
+

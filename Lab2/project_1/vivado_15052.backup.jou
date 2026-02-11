@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Mar  4 16:31:10 2024
+# Process ID: 15052
+# Current directory: F:/V_project/Lab2/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13700 F:\V_project\Lab2\project_1\project_1.xpr
+# Log file: F:/V_project/Lab2/project_1/vivado.log
+# Journal file: F:/V_project/Lab2/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project F:/V_project/Lab2/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb.tcl
+launch_simulation -mode post-synthesis -type functional
+source tb.tcl
+launch_simulation -mode post-synthesis -type timing
+source tb.tcl
+current_sim simulation_1
+launch_simulation -mode post-implementation -type timing
+source tb.tcl
+close_sim
+current_sim simulation_3
+close_sim
+current_sim simulation_2
+close_sim
+close_sim

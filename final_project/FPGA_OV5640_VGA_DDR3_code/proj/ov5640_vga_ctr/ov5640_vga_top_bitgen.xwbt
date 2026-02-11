@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=E:\Others\Alinx\XC6SLX16\FPGA_CODE\ov5640_vga_demo\proj\ov5640_vga_ctr\ov5640_vga_top.ncd
+OUTFILE=E:\Others\Alinx\XC6SLX16\FPGA_CODE\ov5640_vga_demo\proj\ov5640_vga_ctr\ov5640_vga_top.bit
+FAMILY=Spartan6
+PART=xc6slx16-2csg324
+WORKINGDIR=E:\Others\Alinx\XC6SLX16\FPGA_CODE\ov5640_vga_demo\proj\ov5640_vga_ctr
+LICENSE=WebPack
+USER_INFO=_

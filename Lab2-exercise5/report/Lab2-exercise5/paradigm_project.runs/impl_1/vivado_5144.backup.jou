@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Apr 24 14:19:46 2024
+# Process ID: 5144
+# Current directory: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1
+# Command line: vivado.exe -log final_presentation.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source final_presentation.tcl -notrace
+# Log file: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1/final_presentation.vdi
+# Journal file: D:/Place_for_file/FPGA_files/Lab2-exercise5/paradigm_project.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source final_presentation.tcl -notrace

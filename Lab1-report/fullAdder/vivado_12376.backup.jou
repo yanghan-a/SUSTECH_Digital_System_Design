@@ -1,0 +1,81 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Feb 27 00:13:13 2024
+# Process ID: 12376
+# Current directory: D:/Place_for_file/FPGA_files/fullAdder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15476 D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/fullAdder/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/fullAdder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.xpr
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd] -no_script -reset -force -quiet
+remove_files  D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/Counter.vhd
+import_files
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/constrs_1/new/counter.xdc
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_counter.vhd
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/imports/fullAdder/counter_tbw_behav.wcfg
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/fullAdder.vhd w ]
+add_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sources_1/new/fullAdder.vhd
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd w ]
+add_files -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_fullAdder.tcl
+add_bp {D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd} 53
+remove_bps -file {D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd} -line 53
+set_property -name {xsim.simulate.runtime} -value {100ns} -objects [get_filesets sim_1]
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+current_wave_config {Untitled 4}
+add_wave {{/tb_fullAdder}} 
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+set_property source_mgmt_mode All [current_project]
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+update_compile_order -fileset sim_1
+launch_simulation
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+file delete -force D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd w ]
+add_files -fileset sim_1 D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd
+update_compile_order -fileset sim_1
+launch_simulation
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+update_compile_order -fileset sim_1
+close_sim
+launch_simulation
+source tb_fullAdder.tcl
+close_sim
+launch_simulation
+source tb_fullAdder.tcl

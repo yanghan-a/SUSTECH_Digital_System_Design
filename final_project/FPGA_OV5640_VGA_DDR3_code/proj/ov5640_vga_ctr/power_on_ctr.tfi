@@ -1,0 +1,14 @@
+
+
+
+// Instantiate the module
+power_on_ctr instance_name (
+    .clk(clk), 
+    .rst(rst), 
+    .camera_rstn(camera_rstn), 
+    .camera_pwnd(camera_pwnd), 
+    .soft_rst(soft_rst), 
+    .power_on_vd(power_on_vd)
+    );
+
+

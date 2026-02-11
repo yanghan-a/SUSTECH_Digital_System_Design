@@ -1,0 +1,17 @@
+
+
+
+// Instantiate the module
+video_capture instance_name (
+    .camera_PCLK_i(camera_PCLK_i), 
+    .camera_HREF_i(camera_HREF_i), 
+    .camera_VSYNC_i(camera_VSYNC_i), 
+    .config_reg_done_i(config_reg_done_i), 
+    .camera_data_i(camera_data_i), 
+    .ddr3_wren_o(ddr3_wren_o), 
+    .ddr3_wr_addr_rst_o(ddr3_wr_addr_rst_o), 
+    .ddr3_data_camera_o(ddr3_data_camera_o), 
+    .frame_switch_o(frame_switch_o)
+    );
+
+

@@ -1,0 +1,1474 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Wed Sep 12 14:20:50 2018
+//! **************************************************************************
+
+SCHEMATIC START;
+CONFIG VCCAUX = "3.3";
+COMP "camera_reset" LOCATE = SITE "K18" LEVEL 1;
+COMP "camera_vsync" LOCATE = SITE "T18" LEVEL 1;
+COMP "camera_data<0>" LOCATE = SITE "M18" LEVEL 1;
+COMP "camera_data<1>" LOCATE = SITE "M16" LEVEL 1;
+COMP "camera_data<2>" LOCATE = SITE "H17" LEVEL 1;
+COMP "camera_data<3>" LOCATE = SITE "H18" LEVEL 1;
+COMP "camera_data<4>" LOCATE = SITE "N17" LEVEL 1;
+COMP "camera_data<5>" LOCATE = SITE "L18" LEVEL 1;
+COMP "camera_data<6>" LOCATE = SITE "N15" LEVEL 1;
+COMP "camera_data<7>" LOCATE = SITE "P18" LEVEL 1;
+COMP "i2c_sclk" LOCATE = SITE "T17" LEVEL 1;
+COMP "mcb3_zio" LOCATE = SITE "L6" LEVEL 1;
+COMP "mcb3_rzq" LOCATE = SITE "C2" LEVEL 1;
+COMP "reset_n" LOCATE = SITE "N4" LEVEL 1;
+COMP "i2c_sdat" LOCATE = SITE "N16" LEVEL 1;
+COMP "ddr3_wr_ctr/mcb3_dram_reset_n" LOCATE = SITE "E4" LEVEL 1;
+COMP "camera_href" LOCATE = SITE "P17" LEVEL 1;
+COMP "camera_pclk" LOCATE = SITE "U17" LEVEL 1;
+PIN camera_pclk_pin<0> = BEL "camera_pclk" PINNAME PAD;
+PIN "camera_pclk_pin<0>" CLOCK_DEDICATED_ROUTE = FALSE;
+COMP "camera_xclk" LOCATE = SITE "N18" LEVEL 1;
+COMP "camera_pwnd" LOCATE = SITE "L17" LEVEL 1;
+COMP "vga_hsync" LOCATE = SITE "C17" LEVEL 1;
+COMP "mcb3_dram_dq<10>" LOCATE = SITE "N2" LEVEL 1;
+COMP "mcb3_dram_dq<11>" LOCATE = SITE "N1" LEVEL 1;
+COMP "mcb3_dram_dq<12>" LOCATE = SITE "T2" LEVEL 1;
+COMP "mcb3_dram_dq<13>" LOCATE = SITE "T1" LEVEL 1;
+COMP "mcb3_dram_dq<14>" LOCATE = SITE "U2" LEVEL 1;
+COMP "mcb3_dram_dq<15>" LOCATE = SITE "U1" LEVEL 1;
+COMP "mcb3_dram_ck" LOCATE = SITE "G3" LEVEL 1;
+COMP "mcb3_dram_dm" LOCATE = SITE "K3" LEVEL 1;
+COMP "vga_vsync" LOCATE = SITE "C18" LEVEL 1;
+COMP "led<0>" LOCATE = SITE "V5" LEVEL 1;
+COMP "led<1>" LOCATE = SITE "R3" LEVEL 1;
+COMP "led<2>" LOCATE = SITE "T3" LEVEL 1;
+COMP "led<3>" LOCATE = SITE "T4" LEVEL 1;
+COMP "strobe_key" LOCATE = SITE "P7" LEVEL 1;
+COMP "mcb3_dram_udqs_n" LOCATE = SITE "P1" LEVEL 1;
+COMP "vga_b<0>" LOCATE = SITE "B14" LEVEL 1;
+COMP "vga_b<1>" LOCATE = SITE "A16" LEVEL 1;
+COMP "vga_b<2>" LOCATE = SITE "F16" LEVEL 1;
+COMP "vga_b<3>" LOCATE = SITE "F15" LEVEL 1;
+COMP "vga_b<4>" LOCATE = SITE "B16" LEVEL 1;
+COMP "vga_g<0>" LOCATE = SITE "C14" LEVEL 1;
+COMP "vga_g<1>" LOCATE = SITE "A15" LEVEL 1;
+COMP "vga_g<2>" LOCATE = SITE "A12" LEVEL 1;
+COMP "mcb3_dram_a<10>" LOCATE = SITE "F4" LEVEL 1;
+COMP "vga_g<3>" LOCATE = SITE "A13" LEVEL 1;
+COMP "mcb3_dram_a<11>" LOCATE = SITE "D3" LEVEL 1;
+COMP "vga_g<4>" LOCATE = SITE "C15" LEVEL 1;
+COMP "mcb3_dram_a<12>" LOCATE = SITE "G6" LEVEL 1;
+COMP "vga_g<5>" LOCATE = SITE "A14" LEVEL 1;
+COMP "vga_r<0>" LOCATE = SITE "F13" LEVEL 1;
+COMP "vga_r<1>" LOCATE = SITE "D14" LEVEL 1;
+COMP "vga_r<2>" LOCATE = SITE "C13" LEVEL 1;
+COMP "vga_r<3>" LOCATE = SITE "E13" LEVEL 1;
+COMP "vga_r<4>" LOCATE = SITE "F14" LEVEL 1;
+COMP "mcb3_dram_ba<0>" LOCATE = SITE "F2" LEVEL 1;
+COMP "mcb3_dram_ba<1>" LOCATE = SITE "F1" LEVEL 1;
+COMP "mcb3_dram_ba<2>" LOCATE = SITE "E1" LEVEL 1;
+COMP "mcb3_dram_dq<0>" LOCATE = SITE "L2" LEVEL 1;
+COMP "mcb3_dram_dq<1>" LOCATE = SITE "L1" LEVEL 1;
+COMP "mcb3_dram_dq<2>" LOCATE = SITE "K2" LEVEL 1;
+COMP "mcb3_dram_dq<3>" LOCATE = SITE "K1" LEVEL 1;
+COMP "mcb3_dram_dq<4>" LOCATE = SITE "H2" LEVEL 1;
+COMP "mcb3_dram_dq<5>" LOCATE = SITE "H1" LEVEL 1;
+COMP "mcb3_dram_dq<6>" LOCATE = SITE "J3" LEVEL 1;
+COMP "mcb3_dram_dq<7>" LOCATE = SITE "J1" LEVEL 1;
+COMP "mcb3_dram_dq<8>" LOCATE = SITE "M3" LEVEL 1;
+COMP "mcb3_dram_dq<9>" LOCATE = SITE "M1" LEVEL 1;
+COMP "mcb3_dram_cas_n" LOCATE = SITE "K5" LEVEL 1;
+COMP "mcb3_dram_dqs_n" LOCATE = SITE "L3" LEVEL 1;
+COMP "mcb3_dram_ras_n" LOCATE = SITE "L5" LEVEL 1;
+COMP "mcb3_dram_a<0>" LOCATE = SITE "J7" LEVEL 1;
+COMP "mcb3_dram_a<1>" LOCATE = SITE "J6" LEVEL 1;
+COMP "mcb3_dram_a<2>" LOCATE = SITE "H5" LEVEL 1;
+COMP "mcb3_dram_a<3>" LOCATE = SITE "L7" LEVEL 1;
+COMP "mcb3_dram_a<4>" LOCATE = SITE "F3" LEVEL 1;
+COMP "mcb3_dram_a<5>" LOCATE = SITE "H4" LEVEL 1;
+COMP "mcb3_dram_a<6>" LOCATE = SITE "H3" LEVEL 1;
+COMP "mcb3_dram_a<7>" LOCATE = SITE "H6" LEVEL 1;
+COMP "mcb3_dram_a<8>" LOCATE = SITE "D2" LEVEL 1;
+COMP "mcb3_dram_a<9>" LOCATE = SITE "D1" LEVEL 1;
+COMP "mcb3_dram_ck_n" LOCATE = SITE "G1" LEVEL 1;
+COMP "clk_50M" LOCATE = SITE "V10" LEVEL 1;
+COMP "mcb3_dram_we_n" LOCATE = SITE "E3" LEVEL 1;
+COMP "mcb3_dram_udqs" LOCATE = SITE "P2" LEVEL 1;
+COMP "mcb3_dram_cke" LOCATE = SITE "H7" LEVEL 1;
+COMP "mcb3_dram_dqs" LOCATE = SITE "L4" LEVEL 1;
+COMP "mcb3_dram_odt" LOCATE = SITE "K6" LEVEL 1;
+COMP "mcb3_dram_udm" LOCATE = SITE "K4" LEVEL 1;
+PIN register_config/clk_20K_BUFG_pin<1> = BEL "register_config/clk_20K_BUFG"
+        PINNAME O;
+PIN "register_config/clk_20K_BUFG_pin<1>" CLOCK_DEDICATED_ROUTE = FALSE;
+PIN ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2_pin<1> =
+        BEL "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2"
+        PINNAME O;
+PIN "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2_pin<1>"
+        CLOCK_DEDICATED_ROUTE = FALSE;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME P2CLK;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME P2CMDCLK;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME P3CLK;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME P4CLK;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME P5CLK;
+TIMEGRP ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in =
+        BEL "ddr3_wr_ctr/c3_p1_cmd_byte_addr_6" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_7" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_8" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_9" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_10" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_11" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_12" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_13" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_14" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_15" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_16" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_17" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_18" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_19" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_20" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_21" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_22" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_23" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_24" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_25" BEL
+        "ddr3_wr_ctr/c3_p1_cmd_byte_addr_26" PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<254>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<276>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<367>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<447>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<560>"
+        BEL "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK3"
+        BEL "ddr3_wr_ctr/rd_addr_rst_en" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_7" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_8" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_10" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_11" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_12" BEL
+        "ddr3_wr_ctr/rd_start_addr_byte_14" BEL
+        "ddr3_wr_ctr/ddr3_rd_addr_rst_r1" BEL "ddr3_wr_ctr/ddr3_rd_req_r1" BEL
+        "ddr3_wr_ctr/ddr3_rd_en_r1" BEL "ddr3_wr_ctr/ddr3_rd_req_r2" BEL
+        "ddr3_wr_ctr/ddr3_rd_addr_rst_r2" BEL "ddr3_wr_ctr/ddr3_rd_en_r2" BEL
+        "ddr3_wr_ctr/rd_state_FSM_FFd1" BEL "ddr3_wr_ctr/rd_state_FSM_FFd2"
+        BEL "ddr3_wr_ctr/c3_p1_cmd_en" BEL "ddr3_wr_ctr/c3_p1_cmd_instr_0" BEL
+        "vga_display/ddr3_data_vga_reg_0" BEL
+        "vga_display/ddr3_data_vga_reg_1" BEL
+        "vga_display/ddr3_data_vga_reg_2" BEL
+        "vga_display/ddr3_data_vga_reg_3" BEL
+        "vga_display/ddr3_data_vga_reg_4" BEL
+        "vga_display/ddr3_data_vga_reg_5" BEL
+        "vga_display/ddr3_data_vga_reg_6" BEL
+        "vga_display/ddr3_data_vga_reg_7" BEL
+        "vga_display/ddr3_data_vga_reg_8" BEL
+        "vga_display/ddr3_data_vga_reg_9" BEL
+        "vga_display/ddr3_data_vga_reg_10" BEL
+        "vga_display/ddr3_data_vga_reg_11" BEL
+        "vga_display/ddr3_data_vga_reg_12" BEL
+        "vga_display/ddr3_data_vga_reg_13" BEL
+        "vga_display/ddr3_data_vga_reg_14" BEL
+        "vga_display/ddr3_data_vga_reg_15" BEL
+        "vga_display/ddr3_data_vga_reg_16" BEL
+        "vga_display/ddr3_data_vga_reg_17" BEL
+        "vga_display/ddr3_data_vga_reg_18" BEL
+        "vga_display/ddr3_data_vga_reg_19" BEL
+        "vga_display/ddr3_data_vga_reg_20" BEL
+        "vga_display/ddr3_data_vga_reg_21" BEL
+        "vga_display/ddr3_data_vga_reg_22" BEL
+        "vga_display/ddr3_data_vga_reg_23" BEL
+        "vga_display/ddr3_data_vga_reg_24" BEL
+        "vga_display/ddr3_data_vga_reg_25" BEL
+        "vga_display/ddr3_data_vga_reg_26" BEL
+        "vga_display/ddr3_data_vga_reg_27" BEL
+        "vga_display/ddr3_data_vga_reg_28" BEL
+        "vga_display/ddr3_data_vga_reg_29" BEL
+        "vga_display/ddr3_data_vga_reg_30" BEL
+        "vga_display/ddr3_data_vga_reg_31" BEL
+        "vga_display/ddr3_data_vga_reg_32" BEL
+        "vga_display/ddr3_data_vga_reg_33" BEL
+        "vga_display/ddr3_data_vga_reg_34" BEL
+        "vga_display/ddr3_data_vga_reg_35" BEL
+        "vga_display/ddr3_data_vga_reg_36" BEL
+        "vga_display/ddr3_data_vga_reg_37" BEL
+        "vga_display/ddr3_data_vga_reg_38" BEL
+        "vga_display/ddr3_data_vga_reg_39" BEL
+        "vga_display/ddr3_data_vga_reg_40" BEL
+        "vga_display/ddr3_data_vga_reg_41" BEL
+        "vga_display/ddr3_data_vga_reg_42" BEL
+        "vga_display/ddr3_data_vga_reg_43" BEL
+        "vga_display/ddr3_data_vga_reg_44" BEL
+        "vga_display/ddr3_data_vga_reg_45" BEL
+        "vga_display/ddr3_data_vga_reg_46" BEL
+        "vga_display/ddr3_data_vga_reg_47" BEL
+        "vga_display/ddr3_data_vga_reg_48" BEL
+        "vga_display/ddr3_data_vga_reg_49" BEL
+        "vga_display/ddr3_data_vga_reg_50" BEL
+        "vga_display/ddr3_data_vga_reg_51" BEL
+        "vga_display/ddr3_data_vga_reg_52" BEL
+        "vga_display/ddr3_data_vga_reg_53" BEL
+        "vga_display/ddr3_data_vga_reg_54" BEL
+        "vga_display/ddr3_data_vga_reg_55" BEL
+        "vga_display/ddr3_data_vga_reg_56" BEL
+        "vga_display/ddr3_data_vga_reg_57" BEL
+        "vga_display/ddr3_data_vga_reg_58" BEL
+        "vga_display/ddr3_data_vga_reg_59" BEL
+        "vga_display/ddr3_data_vga_reg_60" BEL
+        "vga_display/ddr3_data_vga_reg_61" BEL
+        "vga_display/ddr3_data_vga_reg_62" BEL
+        "vga_display/ddr3_data_vga_reg_63" BEL "vga_display/vga_vsync_r1" BEL
+        "vga_display/vga_R_0" BEL "vga_display/vga_R_1" BEL
+        "vga_display/vga_R_2" BEL "vga_display/vga_R_3" BEL
+        "vga_display/vga_R_4" BEL "vga_display/vga_G_0" BEL
+        "vga_display/vga_G_1" BEL "vga_display/vga_G_2" BEL
+        "vga_display/vga_G_3" BEL "vga_display/vga_G_4" BEL
+        "vga_display/vga_G_5" BEL "vga_display/vga_B_0" BEL
+        "vga_display/vga_B_1" BEL "vga_display/vga_B_2" BEL
+        "vga_display/vga_B_3" BEL "vga_display/vga_B_4" BEL
+        "vga_display/ddr3_rd_en" BEL "vga_display/vga_vsync_r2" BEL
+        "vga_display/ddr3_rd_req" BEL "vga_display/hor_pix_cnt_0" BEL
+        "vga_display/hor_pix_cnt_1" BEL "vga_display/hor_pix_cnt_2" BEL
+        "vga_display/hor_pix_cnt_3" BEL "vga_display/hor_pix_cnt_4" BEL
+        "vga_display/hor_pix_cnt_5" BEL "vga_display/hor_pix_cnt_6" BEL
+        "vga_display/hor_pix_cnt_7" BEL "vga_display/hor_pix_cnt_8" BEL
+        "vga_display/hor_pix_cnt_9" BEL "vga_display/hor_pix_cnt_10" BEL
+        "vga_display/ver_pix_cnt_0" BEL "vga_display/ver_pix_cnt_1" BEL
+        "vga_display/ver_pix_cnt_2" BEL "vga_display/ver_pix_cnt_3" BEL
+        "vga_display/ver_pix_cnt_4" BEL "vga_display/ver_pix_cnt_5" BEL
+        "vga_display/ver_pix_cnt_6" BEL "vga_display/ver_pix_cnt_7" BEL
+        "vga_display/ver_pix_cnt_8" BEL "vga_display/ver_pix_cnt_9" BEL
+        "vga_display/ver_pix_cnt_10" BEL "vga_display/vga_Vsync" BEL
+        "vga_display/vga_Hsync" BEL "vga_display/hor_pixel_vd" BEL
+        "vga_display/ver_pixel_vd" BEL "vga_display/ddr3_rd_addr_rst" BEL
+        "vga_display/shift_cnt_FSM_FFd2" BEL "vga_display/shift_cnt_FSM_FFd1";
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<661>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME UICLK;
+TIMEGRP
+        ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in
+        = PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<661>"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/RZQ_IN_R1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/ZIO_IN_R1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/ZIO_IN_R2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/RZQ_IN_R2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/IODRP2_RZQ"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/gen_zio.IODRP2_ZIO"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/PLL_LOCK_R1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/PLL_LOCK_R2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_CMD_VALID"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_USE_BKST"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_R_WB"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_en"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UILDQSINC"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UILDQSDEC"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UIADDR_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UIADDR_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UIADDR_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_w_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_Previous_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_s_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Max_Value_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_w_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Block_Reset"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_s_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_INITIAL_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/P_Term_Prev_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/N_Term_Prev_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_WRITE_DATA_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_CMD_VALID"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_MEMCELL_ADDR_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_MEMCELL_ADDR_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_MEMCELL_ADDR_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRPCTRLR_MEMCELL_ADDR_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Active_IODRP_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Active_IODRP_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/count_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/pre_sysrst_cnt_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/pre_sysrst_cnt_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/pre_sysrst_cnt_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/pre_sysrst_cnt_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_8"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RstCounter_9"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd58"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd55"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd57"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd56"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd52"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd54"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd53"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd49"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd51"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd50"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd48"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd47"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd46"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd45"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd42"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd44"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd43"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd39"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd41"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd40"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd36"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd38"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd37"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd35"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd34"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd33"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd32"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd29"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd31"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd30"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd26"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd28"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd27"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd23"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd25"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd24"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd22"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd21"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd20"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd16"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd18"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd17"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd13"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd15"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd14"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd10"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd12"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd11"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd9"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd8"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_dec_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/counter_inc_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_8"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_9"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_10"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_11"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_12"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_13"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_14"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/WAIT_200us_COUNTER_15"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/rd_not_write_reg"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/AddressPhase"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/DRP_CS"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/memcell_addr_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/memcell_addr_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/memcell_addr_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/memcell_addr_reg_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/data_reg_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/DRP_ADD"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/shift_through_reg_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/read_data_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd8"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/bit_cnt_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/bit_cnt_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/bit_cnt_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/state_FSM_FFd4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/rd_not_write_reg"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/AddressPhase"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/DRP_CS"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/MCB_UIREAD"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/memcell_addr_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/memcell_addr_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/memcell_addr_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/memcell_addr_reg_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/data_reg_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/DRP_BKST"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/DRP_ADD"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/shift_through_reg_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/state_FSM_FFd4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/state_FSM_FFd3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/state_FSM_FFd2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/bit_cnt_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/bit_cnt_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/bit_cnt_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_mcb_controller/state_FSM_FFd1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/First_Dyn_Cal_Done"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Pre_SYSRST"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UIDONECAL"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UICMDEN"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/MCB_UIDRPUPDATE"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/First_In_Term_Done"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DONE_SOFTANDHARD_CAL"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Rst_condition1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MODE"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Pre_SYSRST_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Pre_SYSRST_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/syn_uiclk_pll_lock"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/normal_operation_window"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/powerup_pll_locked"
+        BEL "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK1";
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<642>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME PLLCLK1;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_udm_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_udm_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ldm_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ldm_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[0].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[0].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[1].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[1].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[2].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[2].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[3].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[3].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[4].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[4].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[5].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[5].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[6].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[6].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[7].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[7].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[8].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[8].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[9].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[9].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[10].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[10].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[11].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[11].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[12].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[12].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[13].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[13].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[14].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[14].oserdes2_dq_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[15].oserdes2_dq_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[15].oserdes2_dq_0"
+        PINNAME CLK0;
+TIMEGRP ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180 = PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<642>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_udm_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ldm_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[0].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[1].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[2].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[3].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[4].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[5].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[6].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[7].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[8].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[9].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[10].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[11].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[12].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[13].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[14].oserdes2_dq_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_dq[15].oserdes2_dq_0_pins<0>";
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<641>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0"
+        PINNAME PLLCLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[0].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[0].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[1].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[1].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[2].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[2].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[3].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[3].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[4].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[4].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[5].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[5].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[6].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[6].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[7].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[7].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[8].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[8].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[9].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[9].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[10].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[10].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[11].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[11].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[12].ioi_addr_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[12].ioi_addr_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[0].ioi_ba_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[0].ioi_ba_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[1].ioi_ba_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[1].ioi_ba_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[2].ioi_ba_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[2].ioi_ba_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cas_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cas_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cke_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cke_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_odt.ioi_odt_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_odt.ioi_odt_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ras_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ras_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_rst.ioi_rst_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_rst.ioi_rst_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_we_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_we_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsp_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsp_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsn_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsn_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsp_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsp_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsn_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsn_0"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0/N_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0/N"
+        PINNAME CLK0;
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0"
+        PINNAME CLK0;
+TIMEGRP ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0 = PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0_pins<641>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[0].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[1].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[2].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[3].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[4].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[5].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[6].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[7].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[8].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[9].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[10].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[11].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_addr_oserdes2[12].ioi_addr_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[0].ioi_ba_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[1].ioi_ba_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ba_oserdes2[2].ioi_ba_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cas_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_cke_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_odt.ioi_odt_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ras_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_ioi_rst.ioi_rst_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_we_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsp_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_dqsn_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsp_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/oserdes2_udqsn_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0/N_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/ioi_ck_0_pins<0>";
+TIMEGRP ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_0"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_1"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_2"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_3"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_4"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_5"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_6"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_7"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_8"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_9"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_10"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_11"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_12"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_13"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_14"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_16"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_17"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_18"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_19"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_20"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_21"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_22"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_23"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24"
+        BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked"
+        BEL "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK0";
+PIN
+        ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/SP6_BUFIO2_INSERT_PLL1_ML_BUFIO2_0_pins<0>
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/SP6_BUFIO2_INSERT_PLL1_ML_BUFIO2_0"
+        PINNAME DIVCLK;
+PIN ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv_pins<2> =
+        BEL "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv"
+        PINNAME CLKIN1;
+TIMEGRP sys_clk_pin = PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/SP6_BUFIO2_INSERT_PLL1_ML_BUFIO2_0_pins<0>"
+        PIN
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv_pins<2>";
+TIMEGRP ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in
+        = BEL
+        "ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2" BEL
+        "register_config/clk_20K" BEL "register_config/clk_20K_cnt_0" BEL
+        "register_config/clk_20K_cnt_1" BEL "register_config/clk_20K_cnt_2"
+        BEL "register_config/clk_20K_cnt_3" BEL
+        "register_config/clk_20K_cnt_6" BEL "register_config/clk_20K_cnt_4"
+        BEL "register_config/clk_20K_cnt_5" BEL
+        "register_config/clk_20K_cnt_7" BEL "register_config/clk_20K_cnt_8"
+        BEL "register_config/clk_20K_cnt_9" BEL
+        "register_config/clk_20K_cnt_10" BEL
+        "register_config/iic_commu/iic_clk_cnt_0" BEL
+        "register_config/iic_commu/iic_clk_cnt_1" BEL
+        "register_config/iic_commu/iic_clk_cnt_2" BEL
+        "register_config/iic_commu/iic_clk_cnt_3" BEL
+        "register_config/iic_commu/iic_clk_cnt_4" BEL
+        "register_config/iic_commu/iic_clk_cnt_5" BEL
+        "register_config/iic_commu/iic_clk_cnt_6" BEL
+        "register_config/iic_commu/iic_clk_cnt_7" BEL
+        "register_config/iic_commu/iic_clk_cnt_8" BEL
+        "register_config/iic_commu/iic_clk_cnt_9" BEL
+        "register_config/iic_commu/iic_clk_cnt_10" BEL
+        "register_config/iic_commu/iic_clk_cnt_11" BEL
+        "register_config/iic_commu/iic_clk_cnt_12" BEL
+        "register_config/iic_commu/iic_clk_cnt_13" BEL
+        "register_config/iic_commu/iic_clk_cnt_14" BEL
+        "register_config/iic_commu/iic_clk_cnt_15" BEL
+        "register_config/iic_commu/cyc_count_0" BEL
+        "register_config/iic_commu/cyc_count_1" BEL
+        "register_config/iic_commu/cyc_count_2" BEL
+        "register_config/iic_commu/cyc_count_3" BEL
+        "register_config/iic_commu/cyc_count_4" BEL
+        "register_config/iic_commu/cyc_count_5" BEL
+        "register_config/iic_commu/iic_end_o" BEL
+        "register_config/iic_commu/iic_clk_r" BEL
+        "register_config/iic_commu/sclk" BEL
+        "register_config/iic_commu/reg_sdat" BEL "power_on_ctr/power_on_vd_r"
+        BEL "power_on_ctr/camera_pwnd_r" BEL "power_on_ctr/camera_rstn_r1" BEL
+        "power_on_ctr/camera_pwnd_r1" BEL "power_on_ctr/power_on_lelay_1" BEL
+        "power_on_ctr/power_on_lelay_0" BEL "power_on_ctr/power_on_lelay_4"
+        BEL "power_on_ctr/power_on_lelay_2" BEL
+        "power_on_ctr/power_on_lelay_3" BEL "power_on_ctr/power_on_lelay_7"
+        BEL "power_on_ctr/power_on_lelay_5" BEL
+        "power_on_ctr/power_on_lelay_6" BEL "power_on_ctr/power_on_lelay_8"
+        BEL "power_on_ctr/power_on_lelay_9" BEL
+        "power_on_ctr/power_on_lelay_12" BEL "power_on_ctr/power_on_lelay_10"
+        BEL "power_on_ctr/power_on_lelay_11" BEL
+        "power_on_ctr/power_on_lelay_13" BEL "power_on_ctr/power_on_lelay_14"
+        BEL "power_on_ctr/power_on_lelay_17" BEL
+        "power_on_ctr/power_on_lelay_15" BEL "power_on_ctr/power_on_lelay_16"
+        BEL "power_on_ctr/power_on_lelay_18" BEL
+        "power_on_ctr/power_on_lelay_19" BEL
+        "power_on_ctr/camera_rstn_delay_0" BEL
+        "power_on_ctr/camera_rstn_delay_3" BEL
+        "power_on_ctr/camera_rstn_delay_1" BEL
+        "power_on_ctr/camera_rstn_delay_2" BEL
+        "power_on_ctr/camera_rstn_delay_6" BEL
+        "power_on_ctr/camera_rstn_delay_4" BEL
+        "power_on_ctr/camera_rstn_delay_5" BEL
+        "power_on_ctr/camera_rstn_delay_7" BEL
+        "power_on_ctr/camera_rstn_delay_8" BEL
+        "power_on_ctr/camera_rstn_delay_11" BEL
+        "power_on_ctr/camera_rstn_delay_9" BEL
+        "power_on_ctr/camera_rstn_delay_10" BEL
+        "power_on_ctr/camera_rstn_delay_12" BEL
+        "power_on_ctr/camera_rstn_delay_13" BEL
+        "power_on_ctr/camera_rstn_delay_16" BEL
+        "power_on_ctr/camera_rstn_delay_14" BEL
+        "power_on_ctr/camera_rstn_delay_15" BEL
+        "power_on_ctr/camera_pwnd_delay_0" BEL
+        "power_on_ctr/camera_pwnd_delay_1" BEL
+        "power_on_ctr/camera_pwnd_delay_2" BEL
+        "power_on_ctr/camera_pwnd_delay_3" BEL
+        "power_on_ctr/camera_pwnd_delay_4" BEL
+        "power_on_ctr/camera_pwnd_delay_5" BEL
+        "power_on_ctr/camera_pwnd_delay_6" BEL
+        "power_on_ctr/camera_pwnd_delay_7" BEL
+        "power_on_ctr/camera_pwnd_delay_8" BEL
+        "power_on_ctr/camera_pwnd_delay_9" BEL
+        "power_on_ctr/camera_pwnd_delay_10" BEL
+        "power_on_ctr/camera_pwnd_delay_11" BEL
+        "power_on_ctr/camera_pwnd_delay_12" BEL
+        "power_on_ctr/camera_pwnd_delay_13" BEL
+        "power_on_ctr/camera_pwnd_delay_14" BEL
+        "power_on_ctr/camera_pwnd_delay_15" BEL
+        "power_on_ctr/camera_pwnd_delay_16" BEL
+        "power_on_ctr/camera_pwnd_delay_17" BEL
+        "power_on_ctr/camera_pwnd_delay_18" BEL "power_on_ctr/camera_rstn_r"
+        BEL "power_on_ctr/camera_rstn_rdy" BEL "camera_xclk";
+TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 50 MHz HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180 = PERIOD
+        TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180"
+        TS_sys_clk_pin * 12.5 PHASE 0.8 ns HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in"
+        TS_sys_clk_pin * 1.5625 HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0 = PERIOD
+        TIMEGRP "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0"
+        TS_sys_clk_pin * 12.5 HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in"
+        TS_sys_clk_pin * 0.480769231 HIGH 50%;
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in = PERIOD
+        TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+SCHEMATIC END;
+

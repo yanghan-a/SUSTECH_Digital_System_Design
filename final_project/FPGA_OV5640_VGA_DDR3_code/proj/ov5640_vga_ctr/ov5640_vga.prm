@@ -1,0 +1,17 @@
+PROMGEN: Xilinx Prom Generator P.20131013
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+promgen -w -p mcs -c FF -o E:\Others\Alinx\XC6SLX16\FPGA_CODE\ov5640_vga_demo\proj\ov5640_vga_ctr//ov5640_vga -s 16384 -u 0000 E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ov5640_vga_top.bit -spi 
+
+PROM E:\Others\Alinx\XC6SLX16\FPGA_CODE\ov5640_vga_demo\proj\ov5640_vga_ctr\ov5640_vga.prm map: Thu Sep 06 17:37:14 2018
+
+Calculating PROM checksum with fill value ff
+
+Format        Mcs86 (32-bit)
+Size          16384K
+PROM start    0000:0000
+PROM end      00ff:ffff
+PROM checksum f816bf86
+
+        Addr1        Addr2                     Date File(s)
+    0000:0000    0007:1543     Sep 06 17:30:39 2018 E:/Others/Alinx/XC6SLX16/FPGA_CODE/ov5640_vga_demo/proj/ov5640_vga_ctr/ov5640_vga_top.bit

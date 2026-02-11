@@ -1,0 +1,41 @@
+
+
+
+// Instantiate the module
+ddr3_wr_ctr instance_name (
+    .camera_clk_o(camera_clk_o), 
+    .vga_clk_o(vga_clk_o), 
+    .frame_switch_i(frame_switch_i), 
+    .ddr3_wren_i(ddr3_wren_i), 
+    .ddr3_wr_addr_rst_i(ddr3_wr_addr_rst_i), 
+    .ddr3_data_camera_i(ddr3_data_camera_i), 
+    .ddr3_rd_addr_rst_i(ddr3_rd_addr_rst_i), 
+    .ddr3_rd_req_i(ddr3_rd_req_i), 
+    .ddr3_rd_en_i(ddr3_rd_en_i), 
+    .ddr3_data_vga_o(ddr3_data_vga_o), 
+    .p0_cmd_full_o(p0_cmd_full_o), 
+    .p1_cmd_full_o(p1_cmd_full_o), 
+    .mcb3_dram_dq(mcb3_dram_dq), 
+    .mcb3_dram_a(mcb3_dram_a), 
+    .mcb3_dram_ba(mcb3_dram_ba), 
+    .mcb3_dram_ras_n(mcb3_dram_ras_n), 
+    .mcb3_dram_cas_n(mcb3_dram_cas_n), 
+    .mcb3_dram_we_n(mcb3_dram_we_n), 
+    .mcb3_dram_odt(mcb3_dram_odt), 
+    .mcb3_dram_cke(mcb3_dram_cke), 
+    .mcb3_dram_dm(mcb3_dram_dm), 
+    .mcb3_dram_udqs(mcb3_dram_udqs), 
+    .mcb3_dram_udqs_n(mcb3_dram_udqs_n), 
+    .mcb3_rzq(mcb3_rzq), 
+    .mcb3_zio(mcb3_zio), 
+    .mcb3_dram_udm(mcb3_dram_udm), 
+    .c3_sys_clk(c3_sys_clk), 
+    .c3_sys_rst_n(c3_sys_rst_n), 
+    .c3_rst0(c3_rst0), 
+    .mcb3_dram_dqs(mcb3_dram_dqs), 
+    .mcb3_dram_dqs_n(mcb3_dram_dqs_n), 
+    .mcb3_dram_ck(mcb3_dram_ck), 
+    .mcb3_dram_ck_n(mcb3_dram_ck_n)
+    );
+
+

@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.sim/sim_1/synth/func/xsim/tb_fullAdder_func_synth.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'fullAdder'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.srcs/sim_1/new/tb_fullAdder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_fullAdder'

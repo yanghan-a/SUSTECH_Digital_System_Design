@@ -1,0 +1,1584 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+D:\MySoft_installed\14.7\ISE_DS\ISE\bin\nt64\unwrapped\trce.exe -intstyle ise
+-v 3 -s 2 -n 3 -fastpaths -xml ov5640_vga_top.twx ov5640_vga_top.ncd -o
+ov5640_vga_top.twr ov5640_vga_top.pcf
+
+Design file:              ov5640_vga_top.ncd
+Physical constraint file: ov5640_vga_top.pcf
+Device,package,speed:     xc6slx16,csg324,C,-2 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+================================================================================
+Timing constraint: TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 50 MHz HIGH 
+50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 0 paths analyzed, 0 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 component switching limit errors)
+ Minimum period is   5.000ns.
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 50 MHz HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 0.548ns (period - min period limit)
+  Period: 1.600ns
+  Min period limit: 1.052ns (950.570MHz) (Tpllper_CLKOUT(Foutmax))
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT0
+  Location pin: PLL_ADV_X0Y0.CLKOUT0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk_2x_0
+--------------------------------------------------------------------------------
+Slack: 0.548ns (period - min period limit)
+  Period: 1.600ns
+  Min period limit: 1.052ns (950.570MHz) (Tpllper_CLKOUT(Foutmax))
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT1
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT1
+  Location pin: PLL_ADV_X0Y0.CLKOUT1
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk_2x_180
+--------------------------------------------------------------------------------
+Slack: 5.334ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 2.666ns (375.094MHz) (Tpllper_CLKOUT(Foutmax))
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT3
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/u_pll_adv/CLKOUT3
+  Location pin: PLL_ADV_X0Y0.CLKOUT3
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/mcb_drp_clk_bufg_in
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in =    
+     PERIOD TIMEGRP         
+"ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in"       
+  TS_sys_clk_pin * 2.5 HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 23783 paths analyzed, 1647 endpoints analyzed, 1 failing endpoint
+ 1 timing error detected. (1 setup error, 0 hold errors, 0 component switching limit errors)
+ Minimum period is  28.710ns.
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R1 (SLICE_X1Y48.AX), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     -2.071ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0 (CPU)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R1 (FF)
+  Requirement:          0.800ns
+  Data Path Delay:      1.738ns (Levels of Logic = 0)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.881ns (1.509 - 2.390)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_sysclk_2x_180 rising at 7.200ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.252ns
+
+  Clock Uncertainty:          0.252ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R1
+    Location                 Delay type         Delay(ns)  Physical Resource
+                                                           Logical Resource(s)
+    -----------------------------------------------------  -------------------
+    MCB_X0Y1.SELFREFRESHMODE Tmcbcko_SELFREFRESHMODE  1.000   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0
+                                                           ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0
+    SLICE_X1Y48.AX           net (fanout=1)        0.624   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/selfrefresh_mcb_mode
+    SLICE_X1Y48.CLK          Tdick                 0.114   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R2
+                                                           ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/SELFREFRESH_MCB_MODE_R1
+    -----------------------------------------------------  ---------------------------
+    Total                                          1.738ns (1.114ns logic, 0.624ns route)
+                                                           (64.1% logic, 35.9% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4 (SLICE_X12Y58.CE), 121 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.322ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.536ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.010ns (0.302 - 0.312)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X14Y57.AMUX    Tshcko                0.576   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5
+    SLICE_X14Y57.C1      net (fanout=2)        1.407   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<5>
+    SLICE_X14Y57.C       Tilo                  0.255   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag151
+    SLICE_X15Y58.C5      net (fanout=1)        0.385   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag15
+    SLICE_X15Y58.C       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag14
+    SLICE_X15Y58.D1      net (fanout=3)        0.837   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag13
+    SLICE_X15Y58.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag15
+    SLICE_X11Y57.D5      net (fanout=4)        0.648   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.314   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    -------------------------------------------------  ---------------------------
+    Total                                      7.536ns (2.507ns logic, 5.029ns route)
+                                                       (33.3% logic, 66.7% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.450ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.409ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.009ns (0.188 - 0.197)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y57.BQ      Tcko                  0.430   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<4>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2
+    SLICE_X15Y57.B1      net (fanout=2)        1.102   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<2>
+    SLICE_X15Y57.B       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag2
+    SLICE_X15Y57.C5      net (fanout=1)        0.656   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag1
+    SLICE_X15Y57.CMUX    Tilo                  0.337   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag11
+    SLICE_X14Y57.C3      net (fanout=1)        0.377   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag11
+    SLICE_X14Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag12
+    SLICE_X11Y57.D6      net (fanout=7)        1.012   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.314   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    -------------------------------------------------  ---------------------------
+    Total                                      7.409ns (2.510ns logic, 4.899ns route)
+                                                       (33.9% logic, 66.1% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.483ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.376ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.009ns (0.188 - 0.197)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X12Y57.CQ      Tcko                  0.476   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<3>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2
+    SLICE_X16Y57.A1      net (fanout=6)        1.045   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<2>
+    SLICE_X16Y57.A       Tilo                  0.235   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd37
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o2
+    SLICE_X15Y57.C4      net (fanout=1)        0.524   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o1
+    SLICE_X15Y57.C       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+    SLICE_X15Y57.A6      net (fanout=1)        0.327   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+    SLICE_X15Y57.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o12
+    SLICE_X11Y57.D3      net (fanout=2)        1.341   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.314   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_4
+    -------------------------------------------------  ---------------------------
+    Total                                      7.376ns (2.387ns logic, 4.989ns route)
+                                                       (32.4% logic, 67.6% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7 (SLICE_X12Y58.CE), 121 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.345ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.513ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.010ns (0.302 - 0.312)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X14Y57.AMUX    Tshcko                0.576   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_5
+    SLICE_X14Y57.C1      net (fanout=2)        1.407   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<5>
+    SLICE_X14Y57.C       Tilo                  0.255   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag151
+    SLICE_X15Y58.C5      net (fanout=1)        0.385   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag15
+    SLICE_X15Y58.C       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag14
+    SLICE_X15Y58.D1      net (fanout=3)        0.837   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag13
+    SLICE_X15Y58.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag15
+    SLICE_X11Y57.D5      net (fanout=4)        0.648   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Dec_Flag2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.291   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    -------------------------------------------------  ---------------------------
+    Total                                      7.513ns (2.484ns logic, 5.029ns route)
+                                                       (33.1% logic, 66.9% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.473ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.386ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.009ns (0.188 - 0.197)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y57.BQ      Tcko                  0.430   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<4>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY_2
+    SLICE_X15Y57.B1      net (fanout=2)        1.102   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<2>
+    SLICE_X15Y57.B       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag2
+    SLICE_X15Y57.C5      net (fanout=1)        0.656   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag1
+    SLICE_X15Y57.CMUX    Tilo                  0.337   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag11
+    SLICE_X14Y57.C3      net (fanout=1)        0.377   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag11
+    SLICE_X14Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/TARGET_DQS_DELAY<6>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag12
+    SLICE_X11Y57.D6      net (fanout=7)        1.012   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/Inc_Flag2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.291   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    -------------------------------------------------  ---------------------------
+    Total                                      7.386ns (2.487ns logic, 4.899ns route)
+                                                       (33.7% logic, 66.3% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.506ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      7.353ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.009ns (0.188 - 0.197)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2 to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X12Y57.CQ      Tcko                  0.476   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<3>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_2
+    SLICE_X16Y57.A1      net (fanout=6)        1.045   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<2>
+    SLICE_X16Y57.A       Tilo                  0.235   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd37
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o2
+    SLICE_X15Y57.C4      net (fanout=1)        0.524   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o1
+    SLICE_X15Y57.C       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+    SLICE_X15Y57.A6      net (fanout=1)        0.327   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+    SLICE_X15Y57.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o11
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o12
+    SLICE_X11Y57.D3      net (fanout=2)        1.341   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY[7]_DQS_DELAY_UPPER_LIMIT[7]_LessThan_217_o2
+    SLICE_X11Y57.D       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv11
+    SLICE_X11Y58.A6      net (fanout=2)        0.589   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv1
+    SLICE_X11Y58.A       Tilo                  0.259   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_inc
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.C5      net (fanout=1)        0.602   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE[5]_GND_23_o_Mux_256_o
+    SLICE_X10Y57.CMUX    Tilo                  0.326   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/mcb_ui_ldqs_dec
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE__n1689_inv2
+    SLICE_X12Y58.CE      net (fanout=2)        0.561   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/_n1689_inv
+    SLICE_X12Y58.CLK     Tceck                 0.291   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY<7>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/DQS_DELAY_7
+    -------------------------------------------------  ---------------------------
+    Total                                      7.353ns (2.364ns logic, 4.989ns route)
+                                                       (32.2% logic, 67.8% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd16 (SLICE_X15Y54.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.371ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd16 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.370ns (Levels of Logic = 0)
+  Clock Path Skew:      -0.001ns (0.076 - 0.077)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y54.DQ      Tcko                  0.198   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.SR      net (fanout=99)       0.303   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.CLK     Tcksr       (-Th)     0.131   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd16
+    -------------------------------------------------  ---------------------------
+    Total                                      0.370ns (0.067ns logic, 0.303ns route)
+                                                       (18.1% logic, 81.9% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd18 (SLICE_X15Y54.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.374ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd18 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.373ns (Levels of Logic = 0)
+  Clock Path Skew:      -0.001ns (0.076 - 0.077)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd18
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y54.DQ      Tcko                  0.198   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.SR      net (fanout=99)       0.303   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.CLK     Tcksr       (-Th)     0.128   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd18
+    -------------------------------------------------  ---------------------------
+    Total                                      0.373ns (0.070ns logic, 0.303ns route)
+                                                       (18.8% logic, 81.2% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19 (SLICE_X15Y54.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.381ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.380ns (Levels of Logic = 0)
+  Clock Path Skew:      -0.001ns (0.076 - 0.077)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg to ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y54.DQ      Tcko                  0.198   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.SR      net (fanout=99)       0.303   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/RST_reg
+    SLICE_X15Y54.CLK     Tcksr       (-Th)     0.121   ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/STATE_FSM_FFd19
+    -------------------------------------------------  ---------------------------
+    Total                                      0.380ns (0.077ns logic, 0.303ns route)
+                                                       (20.3% logic, 79.7% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_mcb_drp_clk_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 5.334ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 2.666ns (375.094MHz) (Tbcper_I)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK1/I0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK1/I0
+  Location pin: BUFGMUX_X2Y3.I0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/mcb_drp_clk_bufg_in
+--------------------------------------------------------------------------------
+Slack: 7.000ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 1.000ns (1000.000MHz) (Tmcbcper_UICLK)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/UICLK
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/UICLK
+  Location pin: MCB_X0Y1.UICLK
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk
+--------------------------------------------------------------------------------
+Slack: 7.520ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 0.480ns (2083.333MHz) (Tcp)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/IODRP_CS/CLK
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/gen_term_calib.mcb_soft_calibration_top_inst/mcb_soft_calibration_inst/iodrp_controller/DRP_CS/CK
+  Location pin: SLICE_X10Y39.CLK
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/c3_mcb_drp_clk
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180 = PERIOD      
+   TIMEGRP         
+"ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180"         
+TS_sys_clk_pin * 12.5 PHASE 0.8 ns HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 0 paths analyzed, 0 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 component switching limit errors)
+ Minimum period is   1.499ns.
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180 = PERIOD
+        TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_180"
+        TS_sys_clk_pin * 12.5 PHASE 0.8 ns HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 0.101ns (period - min period limit)
+  Period: 1.600ns
+  Min period limit: 1.499ns (667.111MHz) (Tmcbcper_PLLCLK)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/PLLCLK1
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/PLLCLK1
+  Location pin: MCB_X0Y1.PLLCLK1
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/c3_sysclk_2x_180
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in =        
+ PERIOD TIMEGRP         
+"ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in"         
+TS_sys_clk_pin * 1.5625 HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 1761 paths analyzed, 686 endpoints analyzed, 201 failing endpoints
+ 201 timing errors detected. (201 setup errors, 0 hold errors, 0 component switching limit errors)
+ Minimum period is  52.112ns.
+--------------------------------------------------------------------------------
+
+Paths for end point vga_display/ver_pix_cnt_3 (SLICE_X13Y12.C4), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.914ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          vga_display/ver_pix_cnt_3 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      5.914ns (Levels of Logic = 5)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.337ns (1.470 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 24.000ns
+  Destination Clock:    vga_clk rising at 25.600ns
+  Clock Uncertainty:    0.263ns
+
+  Clock Uncertainty:          0.263ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.276ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to vga_display/ver_pix_cnt_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X7Y15.A6       net (fanout=7)        1.340   c3_rst0
+    SLICE_X7Y15.A        Tilo                  0.259   ddr3_wr_ctr_c3_rst0_1
+                                                       ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C6      net (fanout=9)        0.916   ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C       Tilo                  0.259   vga_display/ver_pix_cnt<10>
+                                                       vga_display/vga_rst_i_12
+    SLICE_X14Y13.A6      net (fanout=10)       0.646   vga_display/vga_rst_i_12
+    SLICE_X14Y13.A       Tilo                  0.254   vga_display/hor_pix_cnt<3>
+                                                       vga_display/vga_rst_i_1
+    SLICE_X13Y12.C4      net (fanout=10)       0.588   vga_display/vga_rst_i_1
+    SLICE_X13Y12.CLK     Tas                   0.373   vga_display/ver_pix_cnt<3>
+                                                       vga_display/Mmux_ver_pix_cnt[10]_GND_8_o_mux_21_OUT51
+                                                       vga_display/ver_pix_cnt_3
+    -------------------------------------------------  ---------------------------
+    Total                                      5.914ns (1.929ns logic, 3.985ns route)
+                                                       (32.6% logic, 67.4% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point vga_display/ver_pix_cnt_8 (SLICE_X11Y13.C6), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.913ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          vga_display/ver_pix_cnt_8 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      5.917ns (Levels of Logic = 5)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.333ns (1.474 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 24.000ns
+  Destination Clock:    vga_clk rising at 25.600ns
+  Clock Uncertainty:    0.263ns
+
+  Clock Uncertainty:          0.263ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.276ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to vga_display/ver_pix_cnt_8
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X7Y15.A6       net (fanout=7)        1.340   c3_rst0
+    SLICE_X7Y15.A        Tilo                  0.259   ddr3_wr_ctr_c3_rst0_1
+                                                       ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C6      net (fanout=9)        0.916   ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C       Tilo                  0.259   vga_display/ver_pix_cnt<10>
+                                                       vga_display/vga_rst_i_12
+    SLICE_X14Y13.A6      net (fanout=10)       0.646   vga_display/vga_rst_i_12
+    SLICE_X14Y13.A       Tilo                  0.254   vga_display/hor_pix_cnt<3>
+                                                       vga_display/vga_rst_i_1
+    SLICE_X11Y13.C6      net (fanout=10)       0.591   vga_display/vga_rst_i_1
+    SLICE_X11Y13.CLK     Tas                   0.373   vga_display/ver_pix_cnt<6>
+                                                       vga_display/Mmux_ver_pix_cnt[10]_GND_8_o_mux_21_OUT101
+                                                       vga_display/ver_pix_cnt_8
+    -------------------------------------------------  ---------------------------
+    Total                                      5.917ns (1.929ns logic, 3.988ns route)
+                                                       (32.6% logic, 67.4% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point vga_display/vga_G_1 (SLICE_X13Y17.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.910ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          vga_display/vga_G_1 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      5.912ns (Levels of Logic = 4)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.335ns (1.472 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 24.000ns
+  Destination Clock:    vga_clk rising at 25.600ns
+  Clock Uncertainty:    0.263ns
+
+  Clock Uncertainty:          0.263ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.276ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to vga_display/vga_G_1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X7Y15.A6       net (fanout=7)        1.340   c3_rst0
+    SLICE_X7Y15.A        Tilo                  0.259   ddr3_wr_ctr_c3_rst0_1
+                                                       ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C6      net (fanout=9)        0.916   ddr3_wr_ctr_c3_rst0_1
+    SLICE_X13Y14.C       Tilo                  0.259   vga_display/ver_pix_cnt<10>
+                                                       vga_display/vga_rst_i_12
+    SLICE_X13Y19.B6      net (fanout=10)       0.637   vga_display/vga_rst_i_12
+    SLICE_X13Y19.B       Tilo                  0.259   vga_display/vga_R<0>
+                                                       vga_display/vga_rst_i_3
+    SLICE_X13Y17.SR      net (fanout=7)        0.550   vga_display/vga_rst_i_3
+    SLICE_X13Y17.CLK     Tsrck                 0.413   vga_display/vga_G<1>
+                                                       vga_display/vga_G_1
+    -------------------------------------------------  ---------------------------
+    Total                                      5.912ns (1.974ns logic, 3.938ns route)
+                                                       (33.4% logic, 66.6% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in"
+        TS_sys_clk_pin * 1.5625 HIGH 50%;
+--------------------------------------------------------------------------------
+
+Paths for end point vga_display/vga_vsync_r1 (SLICE_X14Y14.AX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.421ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               vga_display/vga_Vsync (FF)
+  Destination:          vga_display/vga_vsync_r1 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.423ns (Levels of Logic = 0)
+  Clock Path Skew:      0.002ns (0.044 - 0.042)
+  Source Clock:         vga_clk rising at 12.800ns
+  Destination Clock:    vga_clk rising at 12.800ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: vga_display/vga_Vsync to vga_display/vga_vsync_r1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X15Y14.AQ      Tcko                  0.198   vga_vsync_OBUF
+                                                       vga_display/vga_Vsync
+    SLICE_X14Y14.AX      net (fanout=3)        0.184   vga_vsync_OBUF
+    SLICE_X14Y14.CLK     Tckdi       (-Th)    -0.041   vga_display/vga_R<4>
+                                                       vga_display/vga_vsync_r1
+    -------------------------------------------------  ---------------------------
+    Total                                      0.423ns (0.239ns logic, 0.184ns route)
+                                                       (56.5% logic, 43.5% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point vga_display/ver_pix_cnt_5 (SLICE_X12Y12.D6), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.424ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               vga_display/ver_pix_cnt_5 (FF)
+  Destination:          vga_display/ver_pix_cnt_5 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.424ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         vga_clk rising at 12.800ns
+  Destination Clock:    vga_clk rising at 12.800ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: vga_display/ver_pix_cnt_5 to vga_display/ver_pix_cnt_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X12Y12.DQ      Tcko                  0.200   vga_display/ver_pix_cnt<5>
+                                                       vga_display/ver_pix_cnt_5
+    SLICE_X12Y12.D6      net (fanout=4)        0.034   vga_display/ver_pix_cnt<5>
+    SLICE_X12Y12.CLK     Tah         (-Th)    -0.190   vga_display/ver_pix_cnt<5>
+                                                       vga_display/Mmux_ver_pix_cnt[10]_GND_8_o_mux_21_OUT7
+                                                       vga_display/ver_pix_cnt_5
+    -------------------------------------------------  ---------------------------
+    Total                                      0.424ns (0.390ns logic, 0.034ns route)
+                                                       (92.0% logic, 8.0% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/rd_start_addr_byte_14 (SLICE_X7Y29.D6), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.447ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/rd_start_addr_byte_14 (FF)
+  Destination:          ddr3_wr_ctr/rd_start_addr_byte_14 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.447ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         vga_clk rising at 12.800ns
+  Destination Clock:    vga_clk rising at 12.800ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/rd_start_addr_byte_14 to ddr3_wr_ctr/rd_start_addr_byte_14
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X7Y29.DQ       Tcko                  0.198   ddr3_wr_ctr/rd_start_addr_byte<14>
+                                                       ddr3_wr_ctr/rd_start_addr_byte_14
+    SLICE_X7Y29.D6       net (fanout=3)        0.034   ddr3_wr_ctr/rd_start_addr_byte<14>
+    SLICE_X7Y29.CLK      Tah         (-Th)    -0.215   ddr3_wr_ctr/rd_start_addr_byte<14>
+                                                       ddr3_wr_ctr/rd_start_addr_byte_14_rstpot
+                                                       ddr3_wr_ctr/rd_start_addr_byte_14
+    -------------------------------------------------  ---------------------------
+    Total                                      0.447ns (0.413ns logic, 0.034ns route)
+                                                       (92.4% logic, 7.6% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_vga_clk_bufg_in"
+        TS_sys_clk_pin * 1.5625 HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 10.134ns (period - min period limit)
+  Period: 12.800ns
+  Min period limit: 2.666ns (375.094MHz) (Tbcper_I)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK3/I0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK3/I0
+  Location pin: BUFGMUX_X3Y15.I0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/vga_clk_bufg_in
+--------------------------------------------------------------------------------
+Slack: 11.300ns (period - min period limit)
+  Period: 12.800ns
+  Min period limit: 1.500ns (666.667MHz) (Tmcbcper_P2CMDCLK)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/P2CMDCLK
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/P2CMDCLK
+  Location pin: MCB_X0Y1.P2CMDCLK
+  Clock network: vga_clk
+--------------------------------------------------------------------------------
+Slack: 11.800ns (period - min period limit)
+  Period: 12.800ns
+  Min period limit: 1.000ns (1000.000MHz) (Tmcbcper_P2CLK)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/P2CLK
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/P2CLK
+  Location pin: MCB_X0Y1.P2CLK
+  Clock network: vga_clk
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0 = PERIOD        
+ TIMEGRP "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0"         
+TS_sys_clk_pin * 12.5 HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 0 paths analyzed, 0 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 component switching limit errors)
+ Minimum period is   1.499ns.
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0 = PERIOD
+        TIMEGRP "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk_2x_0"
+        TS_sys_clk_pin * 12.5 HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 0.101ns (period - min period limit)
+  Period: 1.600ns
+  Min period limit: 1.499ns (667.111MHz) (Tmcbcper_PLLCLK)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/PLLCLK0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_wrapper_inst/mcb_ui_top_inst/mcb_raw_wrapper_inst/samc_0/PLLCLK0
+  Location pin: MCB_X0Y1.PLLCLK0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/c3_sysclk_2x
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in =     
+    PERIOD TIMEGRP         
+"ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in"        
+ TS_sys_clk_pin * 0.480769231 HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 2789 paths analyzed, 438 endpoints analyzed, 74 failing endpoints
+ 74 timing errors detected. (74 setup errors, 0 hold errors, 0 component switching limit errors)
+ Minimum period is 146.442ns.
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_3 (SLICE_X22Y29.SR), 3 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.029ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_3 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      4.998ns (Levels of Logic = 3)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.338ns (1.469 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 40.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.293ns
+
+  Clock Uncertainty:          0.293ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to power_on_ctr/camera_rstn_delay_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X15Y33.A6      net (fanout=7)        0.888   c3_rst0
+    SLICE_X15Y33.A       Tilo                  0.259   ddr3_wr_ctr_c3_rst0_2
+                                                       ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.B5      net (fanout=6)        0.912   ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.470   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_3
+    -------------------------------------------------  ---------------------------
+    Total                                      4.998ns (1.850ns logic, 3.148ns route)
+                                                       (37.0% logic, 63.0% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.305ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r1 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_3 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      3.102ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r1 to power_on_ctr/camera_rstn_delay_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X18Y32.AMUX    Tshcko                0.576   camera_reset_OBUF
+                                                       power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.B3      net (fanout=2)        0.866   power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.470   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_3
+    -------------------------------------------------  ---------------------------
+    Total                                      3.102ns (1.383ns logic, 1.719ns route)
+                                                       (44.6% logic, 55.4% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.679ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_3 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      2.728ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r to power_on_ctr/camera_rstn_delay_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X19Y32.CQ      Tcko                  0.430   camera_pwnd_OBUF
+                                                       power_on_ctr/camera_pwnd_r
+    SLICE_X21Y31.B4      net (fanout=4)        0.638   camera_pwnd_OBUF
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.470   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_3
+    -------------------------------------------------  ---------------------------
+    Total                                      2.728ns (1.237ns logic, 1.491ns route)
+                                                       (45.3% logic, 54.7% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_2 (SLICE_X22Y29.SR), 3 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.020ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_2 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      4.989ns (Levels of Logic = 3)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.338ns (1.469 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 40.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.293ns
+
+  Clock Uncertainty:          0.293ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to power_on_ctr/camera_rstn_delay_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X15Y33.A6      net (fanout=7)        0.888   c3_rst0
+    SLICE_X15Y33.A       Tilo                  0.259   ddr3_wr_ctr_c3_rst0_2
+                                                       ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.B5      net (fanout=6)        0.912   ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.461   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_2
+    -------------------------------------------------  ---------------------------
+    Total                                      4.989ns (1.841ns logic, 3.148ns route)
+                                                       (36.9% logic, 63.1% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.314ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r1 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_2 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      3.093ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r1 to power_on_ctr/camera_rstn_delay_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X18Y32.AMUX    Tshcko                0.576   camera_reset_OBUF
+                                                       power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.B3      net (fanout=2)        0.866   power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.461   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_2
+    -------------------------------------------------  ---------------------------
+    Total                                      3.093ns (1.374ns logic, 1.719ns route)
+                                                       (44.4% logic, 55.6% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.688ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_2 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      2.719ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r to power_on_ctr/camera_rstn_delay_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X19Y32.CQ      Tcko                  0.430   camera_pwnd_OBUF
+                                                       power_on_ctr/camera_pwnd_r
+    SLICE_X21Y31.B4      net (fanout=4)        0.638   camera_pwnd_OBUF
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.461   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_2
+    -------------------------------------------------  ---------------------------
+    Total                                      2.719ns (1.228ns logic, 1.491ns route)
+                                                       (45.2% logic, 54.8% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_1 (SLICE_X22Y29.SR), 3 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     -4.009ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_1 (FF)
+  Requirement:          1.600ns
+  Data Path Delay:      4.978ns (Levels of Logic = 3)(Component delays alone exceeds constraint)
+  Clock Path Skew:      -0.338ns (1.469 - 1.807)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 40.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.293ns
+
+  Clock Uncertainty:          0.293ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.120ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24 to power_on_ctr/camera_rstn_delay_1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y28.AQ       Tcko                  0.525   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_24
+    SLICE_X9Y28.A6       net (fanout=9)        0.495   ddr3_wr_ctr/c3_rst0
+    SLICE_X9Y28.A        Tilo                  0.259   c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst_c3_rst0_1
+    SLICE_X15Y33.A6      net (fanout=7)        0.888   c3_rst0
+    SLICE_X15Y33.A       Tilo                  0.259   ddr3_wr_ctr_c3_rst0_2
+                                                       ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.B5      net (fanout=6)        0.912   ddr3_wr_ctr_c3_rst0_2
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.450   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_1
+    -------------------------------------------------  ---------------------------
+    Total                                      4.978ns (1.830ns logic, 3.148ns route)
+                                                       (36.8% logic, 63.2% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.325ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r1 (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_1 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      3.082ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r1 to power_on_ctr/camera_rstn_delay_1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X18Y32.AMUX    Tshcko                0.576   camera_reset_OBUF
+                                                       power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.B3      net (fanout=2)        0.866   power_on_ctr/camera_pwnd_r1
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.450   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_1
+    -------------------------------------------------  ---------------------------
+    Total                                      3.082ns (1.363ns logic, 1.719ns route)
+                                                       (44.2% logic, 55.8% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     38.699ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               power_on_ctr/camera_pwnd_r (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_1 (FF)
+  Requirement:          41.600ns
+  Data Path Delay:      2.708ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.020ns (0.514 - 0.534)
+  Source Clock:         camera_xclk_OBUF rising at 0.000ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.173ns
+
+  Clock Uncertainty:          0.173ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.338ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: power_on_ctr/camera_pwnd_r to power_on_ctr/camera_rstn_delay_1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X19Y32.CQ      Tcko                  0.430   camera_pwnd_OBUF
+                                                       power_on_ctr/camera_pwnd_r
+    SLICE_X21Y31.B4      net (fanout=4)        0.638   camera_pwnd_OBUF
+    SLICE_X21Y31.BMUX    Tilo                  0.337   power_on_vd
+                                                       power_on_ctr/Mcount_camera_rstn_delay_val1
+    SLICE_X22Y29.SR      net (fanout=5)        0.853   power_on_ctr/Mcount_camera_rstn_delay_val
+    SLICE_X22Y29.CLK     Tsrck                 0.450   power_on_ctr/camera_rstn_delay<3>
+                                                       power_on_ctr/camera_rstn_delay_1
+    -------------------------------------------------  ---------------------------
+    Total                                      2.708ns (1.217ns logic, 1.491ns route)
+                                                       (44.9% logic, 55.1% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in"
+        TS_sys_clk_pin * 0.480769231 HIGH 50%;
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_16 (SLICE_X22Y33.CE), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.237ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               power_on_ctr/camera_rstn_rdy (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_16 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.245ns (Levels of Logic = 0)
+  Clock Path Skew:      0.008ns (0.088 - 0.080)
+  Source Clock:         camera_xclk_OBUF rising at 41.600ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: power_on_ctr/camera_rstn_rdy to power_on_ctr/camera_rstn_delay_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X21Y33.DQ      Tcko                  0.198   power_on_ctr/camera_rstn_rdy
+                                                       power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y33.CE      net (fanout=6)        0.139   power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y33.CLK     Tckce       (-Th)     0.092   power_on_ctr/camera_rstn_delay<16>
+                                                       power_on_ctr/camera_rstn_delay_16
+    -------------------------------------------------  ---------------------------
+    Total                                      0.245ns (0.106ns logic, 0.139ns route)
+                                                       (43.3% logic, 56.7% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_15 (SLICE_X22Y32.CE), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.324ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               power_on_ctr/camera_rstn_rdy (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_15 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.333ns (Levels of Logic = 0)
+  Clock Path Skew:      0.009ns (0.089 - 0.080)
+  Source Clock:         camera_xclk_OBUF rising at 41.600ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: power_on_ctr/camera_rstn_rdy to power_on_ctr/camera_rstn_delay_15
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X21Y33.DQ      Tcko                  0.198   power_on_ctr/camera_rstn_rdy
+                                                       power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y32.CE      net (fanout=6)        0.243   power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y32.CLK     Tckce       (-Th)     0.108   power_on_ctr/camera_rstn_delay<15>
+                                                       power_on_ctr/camera_rstn_delay_15
+    -------------------------------------------------  ---------------------------
+    Total                                      0.333ns (0.090ns logic, 0.243ns route)
+                                                       (27.0% logic, 73.0% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point power_on_ctr/camera_rstn_delay_14 (SLICE_X22Y32.CE), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.328ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               power_on_ctr/camera_rstn_rdy (FF)
+  Destination:          power_on_ctr/camera_rstn_delay_14 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.337ns (Levels of Logic = 0)
+  Clock Path Skew:      0.009ns (0.089 - 0.080)
+  Source Clock:         camera_xclk_OBUF rising at 41.600ns
+  Destination Clock:    camera_xclk_OBUF rising at 41.600ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: power_on_ctr/camera_rstn_rdy to power_on_ctr/camera_rstn_delay_14
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X21Y33.DQ      Tcko                  0.198   power_on_ctr/camera_rstn_rdy
+                                                       power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y32.CE      net (fanout=6)        0.243   power_on_ctr/camera_rstn_rdy
+    SLICE_X22Y32.CLK     Tckce       (-Th)     0.104   power_on_ctr/camera_rstn_delay<15>
+                                                       power_on_ctr/camera_rstn_delay_14
+    -------------------------------------------------  ---------------------------
+    Total                                      0.337ns (0.094ns logic, 0.243ns route)
+                                                       (27.9% logic, 72.1% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in =
+        PERIOD TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_camera_clk_bufg_in"
+        TS_sys_clk_pin * 0.480769231 HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 38.934ns (period - min period limit)
+  Period: 41.600ns
+  Min period limit: 2.666ns (375.094MHz) (Tbcper_I)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2/I0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK2/I0
+  Location pin: BUFGMUX_X3Y8.I0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/camera_clk_bufg_in
+--------------------------------------------------------------------------------
+Slack: 41.120ns (period - min period limit)
+  Period: 41.600ns
+  Min period limit: 0.480ns (2083.333MHz) (Tcp)
+  Physical resource: register_config/iic_end/CLK
+  Logical resource: register_config/iic_commu/iic_end_o/CK
+  Location pin: SLICE_X30Y29.CLK
+  Clock network: camera_xclk_OBUF
+--------------------------------------------------------------------------------
+Slack: 41.120ns (period - (min high pulse limit / (high pulse / period)))
+  Period: 41.600ns
+  High pulse: 20.800ns
+  High pulse limit: 0.240ns (Trpw)
+  Physical resource: register_config/iic_end/SR
+  Logical resource: register_config/iic_commu/iic_end_o/SR
+  Location pin: SLICE_X30Y29.SR
+  Clock network: register_config/iic_commu/iic_rstn_i_inv
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: 
+TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in = PERIOD    
+     TIMEGRP         
+"ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in"         
+TS_sys_clk_pin * 2.5 HIGH 50%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 49 paths analyzed, 49 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 setup errors, 0 hold errors, 0 component switching limit errors)
+ Minimum period is   3.250ns.
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_11 (SLICE_X15Y31.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     4.750ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_11 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      3.081ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.037ns (0.304 - 0.341)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_11
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y26.AQ       Tcko                  0.525   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.A3       net (fanout=1)        0.729   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.AMUX     Tilo                  0.326   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp1
+    SLICE_X15Y31.SR      net (fanout=4)        1.122   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp
+    SLICE_X15Y31.CLK     Trck                  0.379   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<11>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_11
+    -------------------------------------------------  ---------------------------
+    Total                                      3.081ns (1.230ns logic, 1.851ns route)
+                                                       (39.9% logic, 60.1% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_14 (SLICE_X15Y31.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     4.775ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_14 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      3.056ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.037ns (0.304 - 0.341)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_14
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y26.AQ       Tcko                  0.525   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.A3       net (fanout=1)        0.729   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.AMUX     Tilo                  0.326   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp1
+    SLICE_X15Y31.SR      net (fanout=4)        1.122   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp
+    SLICE_X15Y31.CLK     Trck                  0.354   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<11>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_14
+    -------------------------------------------------  ---------------------------
+    Total                                      3.056ns (1.205ns logic, 1.851ns route)
+                                                       (39.4% logic, 60.6% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15 (SLICE_X15Y31.SR), 1 path
+--------------------------------------------------------------------------------
+Slack (setup path):     4.778ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15 (FF)
+  Requirement:          8.000ns
+  Data Path Delay:      3.053ns (Levels of Logic = 1)
+  Clock Path Skew:      -0.037ns (0.304 - 0.341)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 0.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.132ns
+
+  Clock Uncertainty:          0.132ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Discrete Jitter (DJ):       0.254ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X6Y26.AQ       Tcko                  0.525   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.A3       net (fanout=1)        0.729   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked
+    SLICE_X6Y28.AMUX     Tilo                  0.326   ddr3_wr_ctr/c3_rst0
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp1
+    SLICE_X15Y31.SR      net (fanout=4)        1.122   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst_tmp
+    SLICE_X15Y31.CLK     Trck                  0.351   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<11>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15
+    -------------------------------------------------  ---------------------------
+    Total                                      3.053ns (1.202ns logic, 1.851ns route)
+                                                       (39.4% logic, 60.6% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in = PERIOD
+        TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_19 (SLICE_X13Y31.DX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.399ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_18 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_19 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.399ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_18 to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_19
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X13Y31.CQ      Tcko                  0.198   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<19>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_18
+    SLICE_X13Y31.DX      net (fanout=1)        0.142   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<18>
+    SLICE_X13Y31.CLK     Tckdi       (-Th)    -0.059   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<19>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_19
+    -------------------------------------------------  ---------------------------
+    Total                                      0.399ns (0.257ns logic, 0.142ns route)
+                                                       (64.4% logic, 35.6% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_3 (SLICE_X14Y31.DX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.439ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_2 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_3 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.439ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_2 to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X14Y31.CQ      Tcko                  0.234   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<3>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_2
+    SLICE_X14Y31.DX      net (fanout=1)        0.164   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<2>
+    SLICE_X14Y31.CLK     Tckdi       (-Th)    -0.041   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<3>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_3
+    -------------------------------------------------  ---------------------------
+    Total                                      0.439ns (0.275ns logic, 0.164ns route)
+                                                       (62.6% logic, 37.4% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_16 (SLICE_X13Y31.AX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.493ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15 (FF)
+  Destination:          ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_16 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.501ns (Levels of Logic = 0)
+  Clock Path Skew:      0.008ns (0.089 - 0.081)
+  Source Clock:         ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Destination Clock:    ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0 rising at 8.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path at Fast Process Corner: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15 to ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_16
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X15Y31.DMUX    Tshcko                0.244   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<11>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_15
+    SLICE_X13Y31.AX      net (fanout=1)        0.198   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<15>
+    SLICE_X13Y31.CLK     Tckdi       (-Th)    -0.059   ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r<19>
+                                                       ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/rst0_sync_r_16
+    -------------------------------------------------  ---------------------------
+    Total                                      0.501ns (0.303ns logic, 0.198ns route)
+                                                       (60.5% logic, 39.5% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: TS_ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in = PERIOD
+        TIMEGRP
+        "ddr3_wr_ctr_ddr3_mig_inst_memc3_infrastructure_inst_clk0_bufg_in"
+        TS_sys_clk_pin * 2.5 HIGH 50%;
+--------------------------------------------------------------------------------
+Slack: 5.334ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 2.666ns (375.094MHz) (Tbcper_I)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK0/I0
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/U_BUFG_CLK0/I0
+  Location pin: BUFGMUX_X3Y6.I0
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0_bufg_in
+--------------------------------------------------------------------------------
+Slack: 7.520ns (period - min period limit)
+  Period: 8.000ns
+  Min period limit: 0.480ns (2083.333MHz) (Tcp)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked/CLK
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked/CK
+  Location pin: SLICE_X6Y26.CLK
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/clk0
+--------------------------------------------------------------------------------
+Slack: 7.520ns (period - (min high pulse limit / (high pulse / period)))
+  Period: 8.000ns
+  High pulse: 4.000ns
+  High pulse limit: 0.240ns (Trpw)
+  Physical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked/SR
+  Logical resource: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/syn_clk0_powerup_pll_locked/SR
+  Location pin: SLICE_X6Y26.SR
+  Clock network: ddr3_wr_ctr/ddr3_mig_inst/memc3_infrastructure_inst/sys_rst
+--------------------------------------------------------------------------------
+
+
+Derived Constraint Report
+Derived Constraints for TS_sys_clk_pin
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+|                               |   Period    |       Actual Period       |      Timing Errors        |      Paths Analyzed       |
+|           Constraint          | Requirement |-------------+-------------|-------------+-------------|-------------+-------------|
+|                               |             |   Direct    | Derivative  |   Direct    | Derivative  |   Direct    | Derivative  |
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+|TS_sys_clk_pin                 |     20.000ns|      5.000ns|     81.425ns|            0|          276|            0|        28382|
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|      8.000ns|     28.710ns|          N/A|            1|            0|        23783|            0|
+| emc3_infrastructure_inst_mcb_d|             |             |             |             |             |             |             |
+| rp_clk_bufg_in                |             |             |             |             |             |             |             |
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|      1.600ns|      1.499ns|          N/A|            0|            0|            0|            0|
+| emc3_infrastructure_inst_clk_2|             |             |             |             |             |             |             |
+| x_180                         |             |             |             |             |             |             |             |
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|     12.800ns|     52.112ns|          N/A|          201|            0|         1761|            0|
+| emc3_infrastructure_inst_vga_c|             |             |             |             |             |             |             |
+| lk_bufg_in                    |             |             |             |             |             |             |             |
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|      1.600ns|      1.499ns|          N/A|            0|            0|            0|            0|
+| emc3_infrastructure_inst_clk_2|             |             |             |             |             |             |             |
+| x_0                           |             |             |             |             |             |             |             |
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|     41.600ns|    146.442ns|          N/A|           74|            0|         2789|            0|
+| emc3_infrastructure_inst_camer|             |             |             |             |             |             |             |
+| a_clk_bufg_in                 |             |             |             |             |             |             |             |
+| TS_ddr3_wr_ctr_ddr3_mig_inst_m|      8.000ns|      3.250ns|          N/A|            0|            0|           49|            0|
+| emc3_infrastructure_inst_clk0_|             |             |             |             |             |             |             |
+| bufg_in                       |             |             |             |             |             |             |             |
++-------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+3 constraints not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock clk_50M
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk_50M        |    7.678|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 276  Score: 798618  (Setup/Max: 798618, Hold: 0)
+
+Constraints cover 28382 paths, 0 nets, and 4019 connections
+
+Design statistics:
+   Minimum period: 146.442ns{1}   (Maximum frequency:   6.829MHz)
+
+
+------------------------------------Footnotes-----------------------------------
+1)  The minimum period statistic assumes all single cycle delays.
+
+Analysis completed Wed Sep 12 14:21:08 2018 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 243 MB
+
+
+

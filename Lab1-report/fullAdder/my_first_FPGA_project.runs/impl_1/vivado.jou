@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Mar 10 11:11:20 2024
+# Process ID: 21672
+# Current directory: D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.runs/impl_1
+# Command line: vivado.exe -log fullAdder.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source fullAdder.tcl -notrace
+# Log file: D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.runs/impl_1/fullAdder.vdi
+# Journal file: D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source fullAdder.tcl -notrace

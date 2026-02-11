@@ -1,0 +1,169 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+
+entity i2c_ctrl is
+    port (
+        clock_i2c   : in  std_logic;      
+        camera_rstn : in  std_logic;   
+        ack         : out std_logic;            
+        i2c_data    : in  std_logic_vector(31 downto 0);          
+        start       : in  std_logic ;            
+        tr_end      : out std_logic ;          
+        i2c_sclk    : out std_logic ;       
+        i2c_sdat    : inout std_logic
+--        ;
+--        cout_out    : out std_logic_vector(5 downto 0)
+    );
+end entity i2c_ctrl;
+
+architecture behavioral of i2c_ctrl is
+
+    signal cyc_count      : std_logic_vector(5 downto 0):="111000";
+    signal reg_sdat       : std_logic;
+    signal sclk           : std_logic;
+    signal ack1, ack2, ack3 : std_logic;
+    signal tr_end_iner    : std_logic;
+
+begin
+--    cout_out<=cyc_count;
+    ack <= ack1 or ack2 or ack3;
+
+    process(clock_i2c, cyc_count, sclk)
+    begin
+        if (unsigned(cyc_count) >= 4) and (unsigned(cyc_count) <= 39) then
+            i2c_sclk <= sclk or not clock_i2c;
+        else
+            i2c_sclk <= sclk or '0';
+        end if;
+    end process;
+
+    process(reg_sdat)
+    begin
+        if reg_sdat = '1' then
+            i2c_sdat <= '1';
+        else
+        
+            if reg_sdat ='Z' then
+                i2c_sdat <= 'Z';
+            else 
+                i2c_sdat <= '0';
+            end if;
+        end if;
+    end process;
+
+    process (clock_i2c, camera_rstn)
+    begin
+        if camera_rstn = '0' then
+            cyc_count <= (others => '1');
+        elsif rising_edge(clock_i2c) then
+            if start = '0' then
+                cyc_count <= (others => '0');
+            elsif unsigned(cyc_count) < 63 then
+                cyc_count <= std_logic_vector(unsigned(cyc_count) + 1);
+            end if;
+        end if;
+    end process;
+
+    process (clock_i2c, camera_rstn)
+    begin
+        if camera_rstn = '0' then
+            tr_end <= '0';
+            ack1 <= '1';
+            ack2 <= '1';
+            ack3 <= '1';
+            sclk <= '1';
+            reg_sdat <= '1';
+        elsif rising_edge(clock_i2c) then
+            case unsigned(cyc_count) is
+                when to_unsigned(0, 6) =>
+                    ack1 <= '1'; ack2 <= '1'; ack3 <= '1'; tr_end <= '0'; sclk <= '1'; reg_sdat <= '1';
+                when to_unsigned(1, 6) =>
+                    reg_sdat <= '0';
+                when to_unsigned(2, 6) =>
+                    sclk <= '0';
+                when to_unsigned(3, 6) =>
+                    reg_sdat <= i2c_data(31);
+                when to_unsigned(4, 6) =>
+                    reg_sdat <= i2c_data(30);
+                when to_unsigned(5, 6) =>
+                    reg_sdat <= i2c_data(29);
+                when to_unsigned(6, 6) =>
+                    reg_sdat <= i2c_data(28);
+                when to_unsigned(7, 6) =>
+                    reg_sdat <= i2c_data(27);
+                when to_unsigned(8, 6) =>
+                    reg_sdat <= i2c_data(26);
+                when to_unsigned(9, 6) =>
+                    reg_sdat <= i2c_data(25);
+                when to_unsigned(10, 6) =>
+                    reg_sdat <= i2c_data(24);
+                when to_unsigned(11, 6) =>
+                    reg_sdat <= 'Z';
+                when to_unsigned(12, 6) =>
+                    reg_sdat <= i2c_data(23); ack1 <= i2c_sdat;
+                when to_unsigned(13, 6) =>
+                    reg_sdat <= i2c_data(22);
+                when to_unsigned(14, 6) =>
+                    reg_sdat <= i2c_data(21);
+                when to_unsigned(15, 6) =>
+                    reg_sdat <= i2c_data(20);
+                when to_unsigned(16, 6) =>
+                    reg_sdat <= i2c_data(19);
+                when to_unsigned(17, 6) =>
+                    reg_sdat <= i2c_data(18);
+                when to_unsigned(18, 6) =>
+                    reg_sdat <= i2c_data(17);
+                when to_unsigned(19, 6) =>
+                    reg_sdat <= i2c_data(16);
+                when to_unsigned(20, 6) =>
+                    reg_sdat <= 'Z';
+                when to_unsigned(21, 6) =>
+                    reg_sdat <= i2c_data(15); ack1 <= i2c_sdat;
+                when to_unsigned(22, 6) =>
+                    reg_sdat <= i2c_data(14);
+                when to_unsigned(23, 6) =>
+                    reg_sdat <= i2c_data(13);
+                when to_unsigned(24, 6) =>
+                    reg_sdat <= i2c_data(12);
+                when to_unsigned(25, 6) =>
+                    reg_sdat <= i2c_data(11);
+                when to_unsigned(26, 6) =>
+                    reg_sdat <= i2c_data(10);
+                when to_unsigned(27, 6) =>
+                    reg_sdat <= i2c_data(9);
+                when to_unsigned(28, 6) =>
+                    reg_sdat <= i2c_data(8);
+                when to_unsigned(29, 6) =>
+                    reg_sdat <= 'Z';
+                when to_unsigned(30, 6) =>
+                    reg_sdat <= i2c_data(7); ack2 <= i2c_sdat;
+                when to_unsigned(31, 6) =>
+                    reg_sdat <= i2c_data(6);
+                when to_unsigned(32, 6) =>
+                    reg_sdat <= i2c_data(5);
+                when to_unsigned(33, 6) =>
+                    reg_sdat <= i2c_data(4);
+                when to_unsigned(34, 6) =>
+                    reg_sdat <= i2c_data(3);
+                when to_unsigned(35, 6) =>
+                    reg_sdat <= i2c_data(2);
+                when to_unsigned(36, 6) =>
+                    reg_sdat <= i2c_data(1);
+                when to_unsigned(37, 6) =>
+                    reg_sdat <= i2c_data(0);
+                when to_unsigned(38, 6) =>
+                    reg_sdat <= 'Z';
+                when to_unsigned(39, 6) =>
+                    ack3 <= i2c_sdat; sclk <= '0'; reg_sdat <= '0';
+                when to_unsigned(40, 6) =>
+                    sclk <= '1';
+                when to_unsigned(41, 6) =>
+                    reg_sdat <= '1'; tr_end <= '1';
+                when others =>
+                    null;
+            end case;
+        end if;
+    end process;
+
+end architecture behavioral;

@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Mar  4 16:15:36 2024
+# Process ID: 3452
+# Current directory: D:/Place_for_file/FPGA_files/fullAdder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2104 D:\Place_for_file\FPGA_files\fullAdder\my_first_FPGA_project.xpr
+# Log file: D:/Place_for_file/FPGA_files/fullAdder/vivado.log
+# Journal file: D:/Place_for_file/FPGA_files/fullAdder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Place_for_file/FPGA_files/fullAdder/my_first_FPGA_project.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_fullAdder.tcl
+launch_simulation -mode post-synthesis -type functional
+source tb_fullAdder.tcl
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+launch_simulation -mode post-implementation -type functional
+source tb_fullAdder.tcl
+launch_simulation -mode post-implementation -type timing
+source tb_fullAdder.tcl
+current_sim simulation_1
+current_sim simulation_3
+relaunch_sim
+close_sim
+launch_simulation -mode post-synthesis -type timing
+current_sim simulation_4
+launch_simulation -mode post-synthesis -type timing
+current_sim simulation_5
+close_sim
+current_sim simulation_4
+close_sim
+current_sim simulation_2
+close_sim
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+current_sim simulation_1
+launch_simulation -mode post-implementation -type timing
+source tb_fullAdder.tcl
+current_sim simulation_1
+close_sim
+close_sim
+close_sim
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+launch_simulation
+source tb_fullAdder.tcl
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+launch_runs impl_1 -jobs 8
+wait_on_run impl_1
+current_design impl_1
+refresh_design
+current_sim simulation_8
+close_sim
+current_design synth_1
+close_design
+launch_simulation -mode post-synthesis -type timing
+launch_simulation -mode post-synthesis -type timing
+close_sim
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+close_sim
+launch_simulation -mode post-synthesis -type timing
+source tb_fullAdder.tcl
+close_sim
